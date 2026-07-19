@@ -1,0 +1,1011 @@
+Student_ID,Student_Name,Gender,Age,City,Attendance,Study_Hours,Parental_Education,English_Marks,Mathematics_Marks,Science_Marks,Social_Science_Marks,Computer_Marks,Total_Marks,Percentage,Result
+STU0001,Jagrati Sibal,Female,18,Nagpur,63.8,5.1,Secondary,92.2,82.7,98.1,96.8,100,469.8,93.96,Pass
+STU0002,Yahvi Kala,Female,18,Nagpur,58.2,7.8,No Formal,96.2,94.4,85.8,87.3,97.3,461,92.2,Pass
+STU0003,Bhavya Sunder,Female,16,Solapur,68.7,4,No Formal,92.8,78.8,73.8,89.7,83.4,418.5,83.7,Pass
+STU0004,Falguni Sarma,Male,17,Nashik,85.1,3.8,No Formal,86.8,78.4,84.9,97.3,90.8,438.2,87.64,Pass
+STU0005,Aadhya Hans,Male,18,Kolhapur,67.5,4,Primary,66.2,90.2,72.5,80.5,71.6,381,76.2,Pass
+STU0006,Gaurang Saxena,Male,19,Satara,85.8,5.8,Postgraduate,93.3,100,94.7,100,92.1,480.1,96.02,Pass
+STU0007,Rehaan Sodhi,Male,17,Aurangabad,63,2,Higher Secondary,51.5,70.1,57.1,65.5,63.4,307.6,61.52,Pass
+STU0008,William Raval,Male,17,Satara,79.7,1.5,Primary,53.1,65.9,61.4,60.5,59.8,300.7,60.14,Pass
+STU0009,Sathvik Bhatnagar,Male,18,Satara,78.6,4,Postgraduate,66,83.1,89.3,87.1,85.3,410.8,82.16,Pass
+STU0010,Unni Modi,Male,17,Aurangabad,91.2,5,Postgraduate,93,81.3,78.8,81.2,89.2,423.5,84.7,Pass
+STU0011,Indrajit Narasimhan,Male,17,Pune,73.1,3.6,,54.8,57.4,63.1,61.6,63.8,300.7,60.14,Pass
+STU0012,Megha Raghavan,Female,17,Kolhapur,64.1,7,Postgraduate,70.9,69.8,81.4,84.3,91.8,398.2,79.64,Pass
+STU0013,Pallavi Bose,Female,18,Pune,94.7,2.8,Secondary,99.3,81.2,75.2,75.5,81.6,412.8,82.56,Pass
+STU0014,Omya Ahuja,Female,17,Nashik,64.2,4.9,Higher Secondary,96.8,100,91.9,94.3,95.8,478.8,95.76,Pass
+STU0015,Tarak Warrior,Female,17,Mumbai,93.6,6.2,Primary,100,100,100,99.4,94,493.4,98.68,Pass
+STU0016,Hemani Bains,Male,16,Nashik,98.9,4.3,Postgraduate,86.6,78.1,95.1,66.7,85.8,412.3,82.46,Pass
+STU0017,Jagvi Andra,Male,15,Pune,90.2,7.4,Secondary,96.1,100,100,100,94.9,491,98.2,Pass
+STU0018,Mitesh Banerjee,Male,17,Solapur,77.9,7.3,Primary,100,100,100,100,100,500,100,Pass
+STU0019,Pratyush Mall,Female,16,Aurangabad,60.2,5.9,Postgraduate,78,86.4,84.1,87,93,428.5,85.7,Pass
+STU0020,Matthew Ravel,Male,17,Pune,68.7,1.2,Primary,58.7,65,67.8,67.3,72,330.8,66.16,Pass
+STU0021,Vaishnavi Ganesan,Female,18,Kolhapur,56.7,3.3,No Formal,67.4,62.6,54.5,61.9,76.4,322.8,64.56,Pass
+STU0022,Yashvi Mukhopadhyay,Female,15,Nagpur,68.6,4.2,No Formal,76.2,51.2,77.3,79.1,73.2,357,71.4,Pass
+STU0023,Abeer Chad,Female,17,Aurangabad,77,3.7,Postgraduate,73.3,70.3,62.9,65.1,65.8,337.4,67.48,Pass
+STU0024,Azad Pal,Male,15,Mumbai,81.8,2.5,Postgraduate,68.2,78.1,81.4,69.8,78.4,375.9,75.18,Pass
+STU0025,Jagat Sharma,Male,18,Mumbai,88.8,6,Higher Secondary,83.7,78.1,88,78,91.4,419.2,83.84,Pass
+STU0026,Praneel Iyer,Male,15,Nagpur,89.3,1.7,Postgraduate,79.7,82.1,68.8,79.8,67.2,377.6,75.52,Pass
+STU0027,Liam Bumb,Male,15,Nashik,89.5,4.8,Secondary,81.5,84.3,88.8,68.5,89,412.1,82.42,Pass
+STU0028,Devika Nazareth,Male,16,Nashik,62.1,6.7,No Formal,100,84.2,94,93.6,94.9,466.7,93.34,Pass
+STU0029,Ekansh Bhasin,Female,18,Pune,92.2,4.9,Primary,92.7,82.3,90,92.6,95.7,453.3,90.66,Pass
+STU0030,Ubika Bhandari,Male,18,Nagpur,94.9,3.5,Postgraduate,72.8,100,75.3,80,78.8,406.9,81.38,Pass
+STU0031,Arya Narang,Female,17,Kolhapur,69.4,7,Graduate,83.7,81.7,100,90.7,90.8,446.9,89.38,Pass
+STU0032,Ati Dube,Male,17,Nagpur,98.9,7.6,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0033,Unnati Jayaraman,Female,16,Nashik,81,4.5,Graduate,84.7,95.8,74.2,73,92,419.7,83.94,Pass
+STU0034,Isaac Viswanathan,Female,15,Nashik,73.3,5.2,No Formal,87.1,81.3,83.6,95.8,100,447.8,89.56,Pass
+STU0035,Yash Chandran,Male,17,Nashik,100,3.7,No Formal,67.6,57.2,56.2,57.3,69.3,307.6,61.52,Pass
+STU0036,Patrick Arora,Male,17,Satara,89.1,4.5,No Formal,75.5,85.1,74.5,72.7,85.4,393.2,78.64,Pass
+STU0037,Megha Shanker,Female,16,Nashik,71.5,6.6,Graduate,62.8,85.6,75.8,64.9,74.7,363.8,72.76,Pass
+STU0038,Gayathri Khare,Male,16,Solapur,98.3,2.4,Postgraduate,66.7,69.7,57,70.2,68.1,331.7,66.34,Pass
+STU0039,Urishilla Hayre,Male,15,Kolhapur,67.7,3.2,Secondary,51,46.6,60.7,56.9,54.7,269.9,53.98,Pass
+STU0040,Gaurika Badami,Female,16,Aurangabad,63.8,8,No Formal,84.1,100,100,94.1,100,478.2,95.64,Pass
+STU0041,Bhavya Pai,Female,18,Solapur,65.9,6.1,Postgraduate,85.7,79.4,79.6,74.1,91,409.8,81.96,Pass
+STU0042,Neha Rattan,Male,15,Nagpur,87.7,7.6,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0043,Thomas Varty,Female,15,Nashik,58.8,2.1,Secondary,47.9,57.9,59.9,51.5,74.8,292,58.4,Pass
+STU0044,Tarak Divan,Female,15,Nashik,99.1,3.4,Secondary,83.5,84.8,72.4,76.4,81.3,398.4,79.68,Pass
+STU0045,Madhav Oommen,Male,16,Nagpur,88,7.8,Higher Secondary,100,100,100,100,93.8,493.8,98.76,Pass
+STU0046,Kala Bajwa,Male,19,Pune,72.6,1.6,Higher Secondary,56.2,58.4,43.1,57.7,44.8,260.2,52.04,Pass
+STU0047,Samaksh Patla,Male,16,Mumbai,84.3,2,Postgraduate,51.7,68.7,71.6,51.8,62.3,306.1,61.22,Pass
+STU0048,Joshua Shanker,Female,16,Aurangabad,97.3,4.2,Primary,81.2,96,77,82.8,86.1,423.1,84.62,Pass
+STU0049,Charita Mitra,Female,15,Nagpur,60.5,4.4,Secondary,58,58.4,57.8,61.8,67,303,60.6,Pass
+STU0050,Wridesh Saran,Male,15,Mumbai,57.3,3.1,Primary,53.6,78.4,63,71.3,59.1,325.4,65.08,Pass
+STU0051,Suhani Mishra,Male,16,Mumbai,87.2,7.8,Higher Secondary,91.7,100,91.4,100,100,483.1,96.62,Pass
+STU0052,Yatan Bawa,Male,17,Nashik,67.3,4.1,Primary,66.7,75.5,82.1,73.9,86.4,384.6,76.92,Pass
+STU0053,Reva Sarna,Male,18,Satara,74.1,5.4,Secondary,72.4,66.8,78.4,86.8,95.6,400,80,Pass
+STU0054,Amruta Jayaraman,Male,19,Aurangabad,79.5,4.9,No Formal,94,87.6,95.3,82.6,94.9,454.4,90.88,Pass
+STU0055,Udyati Bhardwaj,Female,17,Nagpur,63.1,7.6,Graduate,100,82.2,86.7,86.7,92.9,448.5,89.7,Pass
+STU0056,Nisha Seth,Male,18,Pune,97.7,1.3,Postgraduate,46.3,48.9,67.3,61.4,78.2,302.1,60.42,Pass
+STU0057,Luke Sura,Male,17,Nashik,84.9,3,Graduate,55.6,52.3,45.9,61,60.8,275.6,55.12,Pass
+STU0058,Balendra Lata,Female,15,Nagpur,87.4,4.9,Higher Secondary,96.3,88.9,90.4,88.4,96.6,460.6,92.12,Pass
+STU0059,Gabriel Sengupta,Female,16,Solapur,96.9,6.5,Higher Secondary,95.9,100,86.9,100,95.6,478.4,95.68,Pass
+STU0060,Zinal Bora,Female,17,Aurangabad,66,5.7,Postgraduate,97,81.9,97.5,100,100,476.4,95.28,Pass
+STU0061,Upasna Sahni,Male,19,Solapur,81.1,7.9,Postgraduate,86,100,100,95,99.3,480.3,96.06,Pass
+STU0062,Alka Ahuja,Male,18,Kolhapur,99,6.3,Secondary,100,96.1,95.7,100,99.3,491.1,98.22,Pass
+STU0063,Ishanvi Kalita,Male,18,Kolhapur,71.9,3.2,Secondary,37.1,40.4,44.1,37.4,52.2,211.2,42.24,Pass
+STU0064,Vincent Handa,Female,15,Mumbai,78.1,2.2,No Formal,63.9,45,59.3,51.5,56.5,276.2,55.24,Pass
+STU0065,Orinder Handa,Female,18,Kolhapur,59.3,1.5,Graduate,48.5,48.1,48.6,48.3,48.7,242.2,48.44,Pass
+STU0066,Laksh Barad,Male,18,Satara,94,2.8,Higher Secondary,84.4,88.8,88.9,85.2,85.4,432.7,86.54,Pass
+STU0067,Zaitra Vaidya,Female,19,Nagpur,94.2,5.8,Secondary,89.5,94.4,100,94.1,96.3,474.3,94.86,Pass
+STU0068,Henry Wable,Female,17,Kolhapur,65.5,3.9,Graduate,78.5,64.2,76.7,81,84.9,385.3,77.06,Pass
+STU0069,Gaurangi Trivedi,Female,16,Solapur,84,6.9,No Formal,99.5,100,100,100,100,499.5,99.9,Pass
+STU0070,Vasana Dave,Male,17,Pune,58.2,3.9,Secondary,91.9,90.7,72.2,77.6,89.3,421.7,84.34,Pass
+STU0071,Indrajit Baria,Male,19,Mumbai,82.5,2.6,Secondary,70.6,72.9,50.2,48.5,70.2,312.4,62.48,Pass
+STU0072,Gavin Maharaj,Male,19,Aurangabad,76.5,4.5,Secondary,70,80,79,87.5,90.1,406.6,81.32,Pass
+STU0073,Krish Bhasin,Male,15,Satara,60.6,3.5,No Formal,82.1,79.2,70.7,73,71.2,376.2,75.24,Pass
+STU0074,Bhavya Wali,Female,18,Mumbai,98.3,7,,88.8,90,99.4,97.2,100,475.4,95.08,Pass
+STU0075,Gopal Mishra,Female,19,Mumbai,75.1,5,Postgraduate,94.4,100,97.4,96.4,100,488.2,97.64,Pass
+STU0076,Wahab Gandhi,Male,16,Mumbai,56.4,6.1,Postgraduate,93.2,97,78.8,99.5,88.3,456.8,91.36,Pass
+STU0077,Ladli Doshi,Female,16,Mumbai,70.7,6.8,Primary,100,97.4,95,89.4,88.5,470.3,94.06,Pass
+STU0078,Bachittar Khatri,Male,17,Kolhapur,56.6,6.4,Secondary,72.6,77.8,83.1,82.6,86.9,403,80.6,Pass
+STU0079,Lopa Khurana,Male,16,Nagpur,100,7.9,No Formal,100,100,100,100,100,500,100,Pass
+STU0080,Yagnesh Iyer,Male,18,Aurangabad,75.3,4.8,Secondary,68.1,78.8,76,69.5,77.3,369.7,73.94,Pass
+STU0081,Matthew Gala,Male,18,Nashik,96.2,4.2,Primary,80.3,70.3,84.4,73.6,74.4,383,76.6,Pass
+STU0082,Reva Sur,Female,19,Pune,68.2,1,Secondary,48.1,51.6,44.5,46,51.5,241.7,48.34,Pass
+STU0083,Anusha Bala,Female,18,Nashik,95.7,5.7,No Formal,96.2,100,93.4,100,100,489.6,97.92,Pass
+STU0084,Forum Barad,Male,15,Pune,79.4,3.2,Secondary,78.2,69.3,69.4,54.9,73.4,345.2,69.04,Pass
+STU0085,Devika Vora,Female,16,Mumbai,71.7,3.4,Postgraduate,75.6,74.3,71.2,70.1,71.4,362.6,72.52,Pass
+STU0086,Bahadurjit Prashad,Female,15,Pune,70,1.3,Primary,65.1,61.9,71.2,57.7,61.5,317.4,63.48,Pass
+STU0087,Aachal Pingle,Female,19,Satara,90.9,3,Graduate,75.4,68.2,74.4,64.1,81.4,363.5,72.7,Pass
+STU0088,Aishani Bhakta,Female,19,Aurangabad,97.8,4.6,Postgraduate,91.8,78.8,71.4,78.9,75.2,396.1,79.22,Pass
+STU0089,Chasmum Chand,Female,16,Solapur,88.8,8,Higher Secondary,88.8,96.9,75.6,93.9,91,446.2,89.24,Pass
+STU0090,Ansh Prabhu,Female,16,Pune,94.1,1.3,Graduate,66.9,67,72.6,73.6,73,353.1,70.62,Pass
+STU0091,Chaitanya Rajagopalan,Male,16,Satara,86.4,7,Primary,89.5,91.1,82.6,100,100,463.2,92.64,Pass
+STU0092,Irya Bhandari,Female,17,Mumbai,83.7,1.5,Higher Secondary,46.4,54.8,50.7,60.6,57.9,270.4,54.08,Pass
+STU0093,Aarnav Rai,Male,15,Satara,77,4.7,Postgraduate,58.6,71,55.6,73.8,78,337,67.4,Pass
+STU0094,Vrinda Raman,Male,19,Solapur,80,2.3,Secondary,75.9,54.3,80,84.6,74.3,369.1,73.82,Pass
+STU0095,Quincy Salvi,Female,19,Kolhapur,89.4,1.1,Secondary,60.1,71.1,66.4,67.1,65.3,330,66,Pass
+STU0096,Anamika Pillay,Female,16,Nagpur,85,7.6,Secondary,81.1,90.9,89.7,92.1,86.9,440.7,88.14,Pass
+STU0097,Bhavani Ranganathan,Male,17,Mumbai,94.1,4.3,No Formal,74.2,81.3,64.7,68.4,83.8,372.4,74.48,Pass
+STU0098,Nitesh Varty,Male,18,Pune,94.3,3.7,Graduate,84.8,88.9,84.8,88,80,426.5,85.3,Pass
+STU0099,Chameli Kashyap,Female,16,Nagpur,76.2,5.6,Postgraduate,93.8,95.5,82.2,70.4,81.4,423.3,84.66,Pass
+STU0100,Chakradhar Bhagat,Male,17,Kolhapur,79.8,3.9,Graduate,57.6,52.5,59.7,59.4,71,300.2,60.04,Pass
+STU0101,Advaith Suri,Female,16,Nagpur,90.3,4.5,No Formal,93.7,88,100,99.2,95,475.9,95.18,Pass
+STU0102,Tanmayi Pradhan,Female,17,Pune,97.6,6.4,Higher Secondary,100,91.7,100,82.1,100,473.8,94.76,Pass
+STU0103,Laban Patla,Male,18,Aurangabad,94.3,4.8,Primary,92,98.7,94.2,91.8,100,476.7,95.34,Pass
+STU0104,Xavier Deshpande,Male,15,Nagpur,73.4,7.4,Secondary,99,90.2,100,91.5,100,480.7,96.14,Pass
+STU0105,Devansh Rama,Male,17,Pune,82,5.8,Secondary,99,100,100,95.4,100,494.4,98.88,Pass
+STU0106,Vasatika Chatterjee,Female,15,Solapur,97.9,2.7,No Formal,88.1,78.8,73.3,82.3,94.2,416.7,83.34,Pass
+STU0107,Sudiksha Magar,Female,16,Mumbai,96.7,6.9,No Formal,100,100,100,99.8,92.8,492.6,98.52,Pass
+STU0108,Lavanya Gala,Male,19,Satara,63.2,4,No Formal,64.1,67.8,69.7,64,82.6,348.2,69.64,Pass
+STU0109,Vivaan Yohannan,Female,16,Satara,81.6,3.4,Higher Secondary,84,90.4,76.8,71.9,77.8,400.9,80.18,Pass
+STU0110,Omya Ghose,Female,18,Nashik,92.5,2.3,Graduate,44.2,62,58.5,69.9,72,306.6,61.32,Pass
+STU0111,Kavya Chauhan,Female,19,Nagpur,75.2,5.3,No Formal,90.5,78.7,81.6,100,86,436.8,87.36,Pass
+STU0112,Onkar Kumer,Female,16,Solapur,90.2,2.2,Primary,73.1,70.9,85.8,78,81.6,389.4,77.88,Pass
+STU0113,Jonathan Mani,Female,18,Satara,77.2,2.9,Graduate,75,70.4,57.5,60.8,73.4,337.1,67.42,Pass
+STU0114,Gagan Hans,Female,19,Solapur,63,2.5,Primary,45.5,66.6,58.4,60.9,61.8,293.2,58.64,Pass
+STU0115,Charan Guha,Female,16,Solapur,87.5,5.6,Secondary,82.1,68.8,86.7,83.1,87.1,407.8,81.56,Pass
+STU0116,Jagdish Din,Male,17,Pune,61.4,2.3,Graduate,57,69.4,59.2,57.2,50.8,293.6,58.72,Pass
+STU0117,Xalak Mody,Male,15,Aurangabad,84,3.6,Secondary,61.1,70.4,77.5,66.3,79.8,355.1,71.02,Pass
+STU0118,Logan Grewal,Male,16,Kolhapur,63.5,6.6,No Formal,82.9,84.2,93,75.9,84.8,420.8,84.16,Pass
+STU0119,Xalak Samra,Female,16,Nagpur,74.4,3.4,Secondary,78.8,89.6,93.2,74.3,86.6,422.5,84.5,Pass
+STU0120,Daniel Garg,Male,18,Aurangabad,61.7,2.7,No Formal,61.4,66,67.9,57,62.7,315,63,Pass
+STU0121,Falan Krishna,Male,16,Pune,76.7,4.6,No Formal,65.1,70,82.8,73,78.5,369.4,73.88,Pass
+STU0122,Aayush Amble,Male,15,Nashik,62.1,6.3,Postgraduate,100,90.4,87.3,100,100,477.7,95.54,Pass
+STU0123,Baljiwan Dubey,Male,19,Solapur,99.5,5.6,Graduate,86.6,74.8,99.4,83.1,82.7,426.6,85.32,Pass
+STU0124,Victor Dutta,Male,19,Satara,76.7,7.6,Primary,100,100,100,100,100,500,100,Pass
+STU0125,Yatan Issac,Male,15,Nashik,58.5,3.9,No Formal,56.9,78.4,65.7,66.1,75.9,343,68.6,Pass
+STU0126,Manan Natt,Female,17,Pune,83.1,6.4,Primary,99.6,100,94.1,100,100,493.7,98.74,Pass
+STU0127,Leena Nagar,Female,15,Nashik,60.8,6.6,Higher Secondary,97.2,75.8,67.1,88.6,83.2,411.9,82.38,Pass
+STU0128,Charvi Menon,Male,17,Nashik,93.4,6.6,No Formal,89.6,97.2,83.9,73.7,87.6,432,86.4,Pass
+STU0129,Zaitra Sami,Female,15,Mumbai,59,2.9,Postgraduate,66.7,70.5,74,76.5,69.2,356.9,71.38,Pass
+STU0130,Madhav Apte,Male,17,Nashik,89.6,5.5,Graduate,84.1,76.9,100,92.1,88.5,441.6,88.32,Pass
+STU0131,Hritik Wable,Male,16,Mumbai,81.4,1.5,Graduate,69.6,61,62.3,56.4,56.2,305.5,61.1,Pass
+STU0132,Pranit Krishna,Male,15,Satara,61,4.3,No Formal,73.1,68.6,75.4,81.6,75.4,374.1,74.82,Pass
+STU0133,Sanaya Tak,Female,17,Nashik,64.8,4.2,Secondary,73,60.5,49.3,76.7,78.2,337.7,67.54,Pass
+STU0134,Jeremiah Cheema,Male,18,Pune,66.4,6.8,Postgraduate,92.5,99.9,78.9,95.1,77,443.4,88.68,Pass
+STU0135,Oeshi Randhawa,Male,17,Satara,72.3,6.7,Graduate,73.6,82.9,82.7,76.6,84.6,400.4,80.08,Pass
+STU0136,Chavvi Gill,Female,15,Mumbai,89.1,3.2,Higher Secondary,62.6,75.7,73.2,68.8,81.4,361.7,72.34,Pass
+STU0137,Yachana Ravi,Male,17,Nashik,69.9,5.4,Primary,79,89,79.8,70.1,80.9,398.8,79.76,Pass
+STU0138,Irya Bumb,Female,16,Nagpur,88.2,3,Secondary,72.8,56.7,74.9,65.1,63.5,333,66.6,Pass
+STU0139,Samarth Morar,Male,18,Satara,96.8,6.6,Secondary,100,91.4,93.7,89.8,95.1,470,94,Pass
+STU0140,Orinder Bera,Male,16,Nashik,81,2.9,Graduate,69,74.7,91.2,55.7,77.9,368.5,73.7,Pass
+STU0141,Janya Thaman,Female,16,Kolhapur,97.6,6.6,Postgraduate,100,97.9,100,100,100,497.9,99.58,Pass
+STU0142,Veda Dora,Male,18,Satara,94.2,7.6,Graduate,91.2,82.1,92.8,83.2,92.3,441.6,88.32,Pass
+STU0143,Janani Gera,Male,15,Nagpur,55.5,7.8,Primary,91.4,100,100,100,100,491.4,98.28,Pass
+STU0144,Warhi Shroff,Female,15,Solapur,86,5.4,No Formal,82.8,77.2,66.8,60.6,73.6,361,72.2,Pass
+STU0145,Dayamai Sastry,Male,16,Satara,65.5,6.6,Higher Secondary,88,88.4,82.9,88.9,88.1,436.3,87.26,Pass
+STU0146,Ekapad Salvi,Male,17,Aurangabad,84.8,7.8,Graduate,99.2,92.1,97.4,100,100,488.7,97.74,Pass
+STU0147,Isha Barad,Female,18,Aurangabad,70.5,7.3,Postgraduate,100,100,94.9,78.3,94.8,468,93.6,Pass
+STU0148,Vinaya Baral,Female,16,Aurangabad,58.4,1.6,Postgraduate,51.6,48.1,37.7,46.2,57,240.6,48.12,Pass
+STU0149,Jasmit Palan,Female,19,Solapur,86.9,3.8,No Formal,85.7,82.3,80.1,89.8,89.5,427.4,85.48,Pass
+STU0150,Ekapad Bhardwaj,Female,17,Solapur,64.5,5.4,Postgraduate,89.8,76.2,84.7,96.3,93.5,440.5,88.1,Pass
+STU0151,Upadhriti Purohit,Female,16,Kolhapur,73.8,5.4,Primary,80.1,93.5,77.3,91.2,84.1,426.2,85.24,Pass
+STU0152,Udant Maharaj,Male,17,Pune,67.7,5.3,Primary,74.5,89.2,78.7,81.3,79.3,403,80.6,Pass
+STU0153,Owen Yadav,Male,18,Pune,93.5,3.3,No Formal,70.3,71.4,77,75.8,75.3,369.8,73.96,Pass
+STU0154,Krishna Varty,Female,19,Kolhapur,72,6.6,Secondary,91.5,79,88.3,87,100,445.8,89.16,Pass
+STU0155,Amrita Chauhan,Male,16,Satara,97.2,5.2,Higher Secondary,81.1,82.7,87.8,82.9,74.4,408.9,81.78,Pass
+STU0156,Ishanvi Bala,Male,16,Mumbai,97,7.9,No Formal,100,100,100,98.1,100,498.1,99.62,Pass
+STU0157,Oeshi Munshi,Male,19,Mumbai,80.4,5.5,Secondary,72.5,80.5,77.1,89,84,403.1,80.62,Pass
+STU0158,Kashvi Nazareth,Male,19,Satara,94.9,5,Postgraduate,86.4,85.1,94.3,86.3,90.8,442.9,88.58,Pass
+STU0159,Ojasvi Trivedi,Male,17,Solapur,57.5,3.9,No Formal,63.1,70.2,66.2,53.4,69.1,322,64.4,Pass
+STU0160,Radha Bhat,Male,15,Mumbai,95.1,3.6,Secondary,75.5,74,71.4,91.4,90.7,403,80.6,Pass
+STU0161,Darika Prabhakar,Female,15,Nagpur,57.4,6.4,Graduate,83.1,100,86.9,95.7,84.6,450.3,90.06,Pass
+STU0162,Wahab Narayanan,Male,19,Pune,89.4,3.6,Primary,83.4,84.7,81.3,81.7,82.7,413.8,82.76,Pass
+STU0163,Falan More,Female,16,Solapur,81.2,6.2,Secondary,73.8,78.7,86.5,74.8,96.3,410.1,82.02,Pass
+STU0164,Darika Yohannan,Male,17,Aurangabad,67.3,2.8,Primary,67.7,74.1,67.2,58.6,61.5,329.1,65.82,Pass
+STU0165,Max Pal,Male,17,Pune,55.9,2.7,Higher Secondary,59,67.9,54,66.7,72.7,320.3,64.06,Pass
+STU0166,Timothy Khosla,Male,19,Kolhapur,68.6,6.7,No Formal,100,100,100,100,96.8,496.8,99.36,Pass
+STU0167,Abeer Mani,Female,15,Kolhapur,83.2,4.8,Primary,90,98.1,84,83.5,91.9,447.5,89.5,Pass
+STU0168,Fitan Sharma,Female,15,Nagpur,78.7,5.7,Higher Secondary,90.2,76.7,92.8,83.5,80.7,423.9,84.78,Pass
+STU0169,Guneet Rattan,Male,18,Satara,90.4,5.8,No Formal,94.8,91.2,93.2,89.8,100,469,93.8,Pass
+STU0170,Lila Nayak,Male,17,Nashik,56.5,5.2,No Formal,87.9,70.8,68,79.2,83.6,389.5,77.9,Pass
+STU0171,Ekaraj Chokshi,Female,18,Aurangabad,67.1,1.3,Postgraduate,48.5,56.2,60.9,46.8,65.8,278.2,55.64,Pass
+STU0172,Damyanti Singh,Female,15,Mumbai,91.8,1,Primary,65.9,76,73,69.7,73.9,358.5,71.7,Pass
+STU0173,Omya Issac,Male,19,Nashik,81.3,3,No Formal,77.9,67.4,66.6,75.6,73.7,361.2,72.24,Pass
+STU0174,Anmol Kar,Female,17,Satara,55.2,5,Higher Secondary,74.1,66.3,72.4,65.9,69.2,347.9,69.58,Pass
+STU0175,Nathaniel Choudhary,Female,18,Solapur,56.3,4.2,Graduate,68.9,78.6,91.7,70.9,75.6,385.7,77.14,Pass
+STU0176,Naveen Vora,Female,18,Pune,57.3,3.1,Graduate,59.4,63.3,59.6,52.3,60,294.6,58.92,Pass
+STU0177,Ranbir Rai,Male,18,Pune,69.6,1.2,No Formal,50.8,40.4,56.9,66.5,62.6,277.2,55.44,Pass
+STU0178,Faqid Dyal,Female,15,Aurangabad,89.5,3.5,Postgraduate,71.8,89.1,88.3,85.3,81.7,416.2,83.24,Pass
+STU0179,Gautami Dugar,Female,18,Solapur,59,4.1,Postgraduate,90.6,85.3,92.5,85.3,96.5,450.2,90.04,Pass
+STU0180,Ryan Mall,Female,16,Aurangabad,63.9,4.6,Secondary,81.9,66.7,57.7,69.5,72.2,348,69.6,Pass
+STU0181,Qadim Palla,Male,19,Pune,91.3,3.1,Secondary,60.9,57.3,79.7,66.7,83.5,348.1,69.62,Pass
+STU0182,Nidra Bali,Male,16,Solapur,68.3,5.6,Postgraduate,80.3,72.7,79.4,73.2,85.5,391.1,78.22,Pass
+STU0183,Oviya Wali,Female,19,Aurangabad,79.1,3.5,Secondary,81.4,75.3,76.3,77.6,80.8,391.4,78.28,Pass
+STU0184,Samarth De,Male,17,Aurangabad,66.7,7.4,Higher Secondary,88.4,94.5,92,82.7,77.6,435.2,87.04,Pass
+STU0185,Veda Chad,Female,17,Nashik,93.2,6.1,No Formal,100,92.8,88.8,100,100,481.6,96.32,Pass
+STU0186,Matthew Sampath,Male,16,Kolhapur,68.8,1.1,Higher Secondary,37.9,46.8,42.5,45,47.7,219.9,43.98,Pass
+STU0187,Lajita Vora,Male,17,Aurangabad,88.3,5.7,No Formal,100,91.5,77.2,100,100,468.7,93.74,Pass
+STU0188,Xiti Brar,Male,19,Mumbai,,4.5,Higher Secondary,86.7,79.4,87.6,87.9,79.3,420.9,84.18,Pass
+STU0189,Yoshita Balakrishnan,Male,19,Kolhapur,62.7,6.8,Higher Secondary,97.5,75.4,87.5,86.7,94.3,441.4,88.28,Pass
+STU0190,Manthan Wason,Male,16,Solapur,65.6,7.3,Graduate,95.2,90.4,86.6,85.3,97.2,454.7,90.94,Pass
+STU0191,Nakul Kumar,Male,15,Kolhapur,91.6,7.2,Primary,100,100,100,100,100,500,100,Pass
+STU0192,Jason Gopal,Female,19,Aurangabad,57.7,7.9,Higher Secondary,77.3,85.2,76.7,89.2,88.7,417.1,83.42,Pass
+STU0193,Shravya Goswami,Female,19,Nagpur,83,2.9,Graduate,82.5,75.7,84.3,86.9,93,422.4,84.48,Pass
+STU0194,Udarsh Bhalla,Male,19,Kolhapur,75,3,Postgraduate,56.8,54.6,65,55.9,65.2,297.5,59.5,Pass
+STU0195,Kai Mukherjee,Female,18,Satara,93,3.9,Primary,75.8,78.3,65.7,71.7,79.7,371.2,74.24,Pass
+STU0196,Gauri Khanna,Female,15,Satara,83.3,3.2,Graduate,71,56,45.6,53.7,62.5,288.8,57.76,Pass
+STU0197,Fitan Das,Male,17,Satara,85,1.7,Primary,70,52.2,68.5,68.4,77.7,336.8,67.36,Pass
+STU0198,Tanay Kothari,Male,17,Nagpur,85.7,7.5,No Formal,95.4,89.8,100,100,95,480.2,96.04,Pass
+STU0199,Sara Chowdhury,Male,18,Aurangabad,72.7,7.2,Primary,98,95,100,100,92,485,97,Pass
+STU0200,Dhruv Kibe,Female,19,Pune,77.9,3.4,Secondary,64.2,54.7,70.7,69.6,72.2,331.4,66.28,Pass
+STU0201,Chaaya Gokhale,Female,19,Mumbai,61.2,6.4,No Formal,80.4,82.9,79.2,100,95,437.5,87.5,Pass
+STU0202,Sai Gole,Female,16,Satara,74.3,1.9,Postgraduate,70.9,76.2,77.4,71.7,64.7,360.9,72.18,Pass
+STU0203,Falan Anne,Female,15,Nagpur,94.8,6.1,Postgraduate,100,100,100,100,99.3,499.3,99.86,Pass
+STU0204,Jai Bir,Male,19,Pune,81.4,4.8,Secondary,92.4,95,93.1,97.6,84.7,462.8,92.56,Pass
+STU0205,Logan Randhawa,Female,16,Nashik,82.1,3.6,Primary,87.9,65.8,82.9,86.9,90.8,414.3,82.86,Pass
+STU0206,Chatura Bhat,Male,18,Kolhapur,77.9,2.6,Secondary,52,54.6,52.6,70.3,58.8,288.3,57.66,Pass
+STU0207,Imaran Taneja,Male,17,Kolhapur,71.7,3.3,No Formal,53.8,65.1,55.1,58.5,58.8,291.3,58.26,Pass
+STU0208,Anita Chowdhury,Male,18,Pune,98.5,2.3,Higher Secondary,76.8,66,84.3,68.8,78.3,374.2,74.84,Pass
+STU0209,Forum Dube,Female,19,Mumbai,76.3,3.2,Secondary,54,58.2,72.3,57.6,55.6,297.7,59.54,Pass
+STU0210,Ria Khanna,Female,16,Kolhapur,78.1,4.7,Secondary,72.6,68.4,71.9,77.2,81.5,371.6,74.32,Pass
+STU0211,Manbir Gopal,Male,16,Satara,68,5.3,Secondary,72.2,73,82.6,88.8,86.6,403.2,80.64,Pass
+STU0212,Pavani Krishnamurthy,Male,15,Satara,99.1,5.8,Graduate,96.5,80.4,100,97.9,87.3,462.1,92.42,Pass
+STU0213,Vedant Hayre,Female,16,Aurangabad,68.1,2.2,Higher Secondary,78.6,69.8,75.1,57.4,70.3,351.2,70.24,Pass
+STU0214,Qabil Sehgal,Female,16,Nagpur,97.1,5.8,No Formal,92.1,99.6,100,99.2,94.8,485.7,97.14,Pass
+STU0215,Falak Mann,Male,15,Satara,87.9,4.8,No Formal,99.5,93.5,94.1,92.6,91,470.7,94.14,Pass
+STU0216,Tripti Mand,Female,15,Nagpur,60.4,1.3,Higher Secondary,79.7,48.3,48,51.9,55.6,283.5,56.7,Pass
+STU0217,Aradhana Kulkarni,Female,15,Mumbai,56.4,4.1,Postgraduate,82.8,88.2,76.8,76.6,90.8,415.2,83.04,Pass
+STU0218,Yash Sachdev,Male,18,Aurangabad,63.5,3.8,Postgraduate,70.5,82.4,79.3,70.3,64.4,366.9,73.38,Pass
+STU0219,Samuel Nigam,Female,16,Mumbai,75.7,4,Secondary,76.7,81.4,86.4,70.4,83.7,398.6,79.72,Pass
+STU0220,Pranit Nagarajan,Female,15,Nagpur,89.2,3.6,Graduate,77.1,75.4,74.2,72.7,75.6,375,75,Pass
+STU0221,Harshil Ray,Female,15,Aurangabad,63.5,4.3,Primary,77.3,84.5,72.2,77.5,72.4,383.9,76.78,Pass
+STU0222,Pranav Natt,Female,19,Solapur,99.8,3.7,Higher Secondary,83.6,86.2,75.7,88.6,93.5,427.6,85.52,Pass
+STU0223,Warjas Vohra,Female,15,Nashik,76.9,7.9,Postgraduate,94.8,100,100,100,98.4,493.2,98.64,Pass
+STU0224,Anmol Peri,Male,18,Pune,90.6,4.2,No Formal,72.3,83.9,80.3,74.6,73.2,384.3,76.86,Pass
+STU0225,Pallavi Venkataraman,Female,18,Mumbai,55.7,4.6,Primary,80.1,84.2,91.7,86.9,90.9,433.8,86.76,Pass
+STU0226,Zashil Gokhale,Female,16,Kolhapur,73.3,6.4,No Formal,84.5,75.9,92.7,84.1,81.2,418.4,83.68,Pass
+STU0227,Aditya Mammen,Female,19,Satara,61.8,4.3,No Formal,93.5,72.9,65.7,90.9,88.8,411.8,82.36,Pass
+STU0228,Megha Mangal,Male,17,Aurangabad,67.2,1.5,Primary,44.1,56.5,51.4,64.8,58.6,275.4,55.08,Pass
+STU0229,Hitesh Mani,Female,18,Aurangabad,98.9,6.2,Postgraduate,86.8,88.4,80.2,84.1,92.6,432.1,86.42,Pass
+STU0230,Aayush Golla,Male,16,Satara,91.7,3.6,Higher Secondary,78.9,69.8,76.2,75.1,79.5,379.5,75.9,Pass
+STU0231,Fariq Koshy,Male,16,Pune,58.7,1.6,No Formal,55.7,55.2,61.8,70.6,76.4,319.7,63.94,Pass
+STU0232,Janaki Lanka,Male,16,Nagpur,89.9,6.9,Higher Secondary,96.5,84.6,99.9,98.1,94.6,473.7,94.74,Pass
+STU0233,Waida Bir,Male,18,Kolhapur,55.8,2.2,Postgraduate,50.1,53.2,43.8,52.4,70.4,269.9,53.98,Pass
+STU0234,Vritti Shetty,Male,16,Nashik,74.4,4.5,Higher Secondary,70.9,74.5,59.9,73.7,71.5,350.5,70.1,Pass
+STU0235,Manthan Hayre,Male,15,Aurangabad,80.3,5,Postgraduate,86,89.4,72.4,64.8,81.1,393.7,78.74,Pass
+STU0236,Nilima Om,Male,17,Pune,64.9,7.7,Primary,85,78.5,96.2,85.2,94.2,439.1,87.82,Pass
+STU0237,Nirja Sura,Male,18,Mumbai,76.3,2.1,No Formal,69.6,58.7,71,57.5,71.8,328.6,65.72,Pass
+STU0238,Yash Peri,Female,15,Mumbai,96.3,6.9,No Formal,100,99,100,98.7,100,497.7,99.54,Pass
+STU0239,Yashoda Shroff,Male,15,Solapur,63.4,5.2,Primary,81.2,88.7,84.8,88,91.4,434.1,86.82,Pass
+STU0240,Atharv Maharaj,Male,17,Solapur,99.5,7.2,No Formal,93.7,92.4,78.1,90.7,97.8,452.7,90.54,Pass
+STU0241,Varenya Nadkarni,Female,15,Satara,72.7,4.2,Postgraduate,68.7,70,73.3,68,75.4,355.4,71.08,Pass
+STU0242,Vrinda Gola,Female,17,Mumbai,92.5,1.9,Postgraduate,82,71.9,63.3,63.1,82,362.3,72.46,Pass
+STU0243,Kevin Das,Female,17,Nagpur,91.1,5.2,Higher Secondary,81.7,58.3,83.1,92.9,82.6,398.6,79.72,Pass
+STU0244,Matthew Sahota,Male,17,Satara,62.4,2.8,Graduate,56.1,52.1,63.5,64.2,65.7,301.6,60.32,Pass
+STU0245,Zayyan Mohan,Female,19,Kolhapur,57.9,3.1,No Formal,42.9,46,54.9,47.9,42.6,234.3,46.86,Pass
+STU0246,Chaitanya Som,Male,15,Nagpur,93.4,7.2,Secondary,97.5,91.1,99.5,100,100,488.1,97.62,Pass
+STU0247,Viraj Prasad,Male,17,Mumbai,56.3,2,Secondary,60.1,52.4,37.2,55.5,59.5,264.7,52.94,Pass
+STU0248,Upkaar Shah,Female,19,Nagpur,75.7,5.2,Postgraduate,84.2,98.8,100,89.6,100,472.6,94.52,Pass
+STU0249,Amrita Nagi,Male,18,Satara,87.6,4.1,Primary,83.2,78,82.4,75.9,77.1,396.6,79.32,Pass
+STU0250,Kavya Shetty,Male,17,Aurangabad,63.8,3.1,Primary,66.2,79.9,63.2,75.5,78.9,363.7,72.74,Pass
+STU0251,Zansi Peri,Female,19,Nagpur,61.7,2.8,Graduate,61.8,60.8,59.7,57.9,75.3,315.5,63.1,Pass
+STU0252,Mitesh Sampath,Female,15,Mumbai,80.8,5.2,Graduate,89,86.5,93.2,95.1,89.3,453.1,90.62,Pass
+STU0253,Jeevika Ganesan,Female,16,Solapur,83.8,7.8,Secondary,88.5,100,93.9,91.8,100,474.2,94.84,Pass
+STU0254,Warhi Nagar,Female,16,Aurangabad,82.3,7.3,Postgraduate,100,100,100,100,100,500,100,Pass
+STU0255,Yashoda Wali,Male,16,Nashik,97.4,2.4,Primary,75.2,72.3,85,67.2,81.1,380.8,76.16,Pass
+STU0256,Farhan Dada,Female,15,Nashik,75.4,4,No Formal,52.3,36.6,39.1,50.9,55.1,234,46.8,Pass
+STU0257,Ekbal Char,Male,17,Kolhapur,80.7,4.3,,87.2,91.3,100,84.5,94.6,457.6,91.52,Pass
+STU0258,Vasana Kapadia,Female,17,Aurangabad,91.6,1.2,No Formal,61.7,67.8,61.4,61.5,72.4,324.8,64.96,Pass
+STU0259,Rushil Bhargava,Female,15,Aurangabad,59,2.8,Higher Secondary,68.3,66.2,56.2,55.8,61.7,308.2,61.64,Pass
+STU0260,Tristan Bhardwaj,Female,16,Satara,,2.4,No Formal,81.1,73.9,70.4,71,63,359.4,71.88,Pass
+STU0261,Anvi Tandon,Female,18,Pune,95.7,1.8,Secondary,65.3,67.4,49.1,57.9,55.7,295.4,59.08,Pass
+STU0262,Aachal Sarma,Female,16,Aurangabad,69.2,4.2,Secondary,76.9,65,70.7,68.2,72.8,353.6,70.72,Pass
+STU0263,Jagvi Banerjee,Male,17,Aurangabad,83.3,5.3,Higher Secondary,95.3,91.1,92.9,92.6,85,456.9,91.38,Pass
+STU0264,Chakradhar Tak,Female,17,Pune,80.5,4,Higher Secondary,75.3,69,70.6,82.7,86.6,384.2,76.84,Pass
+STU0265,Ekansh Sachdev,Male,18,Nashik,92.1,5.5,Graduate,92.3,92.7,83.2,75.1,71.6,414.9,82.98,Pass
+STU0266,Netra Deshmukh,Female,17,Nashik,93.8,7.9,Higher Secondary,100,77.9,100,89.2,100,467.1,93.42,Pass
+STU0267,Samuel Garde,Female,17,Aurangabad,94.9,6.9,Secondary,98.3,100,100,100,100,498.3,99.66,Pass
+STU0268,Nathan Zacharia,Female,18,Pune,56.2,2.8,No Formal,62.7,76,71.2,80.6,67.4,357.9,71.58,Pass
+STU0269,Yachana Issac,Female,17,Mumbai,87.9,5.8,Secondary,100,92.2,99.6,85.2,99.2,476.2,95.24,Pass
+STU0270,Oni Kaur,Female,19,Nagpur,89,4.9,Secondary,84.2,76.4,84.6,76.7,93.6,415.5,83.1,Pass
+STU0271,Ekalinga Roy,Male,15,Kolhapur,65,3,Graduate,57.8,55.9,53.3,50.6,54.7,272.3,54.46,Pass
+STU0272,Watika Doctor,Male,19,Aurangabad,73.8,4.4,No Formal,88.7,92.6,76.2,94.4,92.6,444.5,88.9,Pass
+STU0273,Tanmayi Pillay,Male,18,Satara,71.7,5.1,Primary,87.9,91.7,96.5,85.8,89,450.9,90.18,Pass
+STU0274,Chanchal Ganesan,Male,17,Pune,88.6,7.6,Graduate,98.6,85.2,100,91.2,94.2,469.2,93.84,Pass
+STU0275,Hemani Magar,Female,19,Aurangabad,65,1.6,Secondary,68.6,73.7,70.2,70.4,78.1,361,72.2,Pass
+STU0276,Zaitra Lad,Female,16,Satara,74.1,3.8,No Formal,85.9,74,87,74.8,85.1,406.8,81.36,Pass
+STU0277,Veda Hans,Male,18,Kolhapur,97.8,7.5,Secondary,100,100,93.7,99,100,492.7,98.54,Pass
+STU0278,Chatresh Roy,Male,16,Aurangabad,76.7,5.7,Higher Secondary,76.5,78,70.7,88,90.2,403.4,80.68,Pass
+STU0279,Sanya Bumb,Female,15,Satara,97.6,4.7,Primary,100,100,100,95.6,100,495.6,99.12,Pass
+STU0280,Jhalak Sehgal,Male,17,Mumbai,89.9,5.6,Primary,100,100,89.4,98.6,100,488,97.6,Pass
+STU0281,Neha Kapoor,Male,16,Kolhapur,64.2,3.4,Secondary,52,62.7,63.1,63.7,62.5,304,60.8,Pass
+STU0282,Avi Mangat,Male,16,Solapur,93.6,2.5,No Formal,72.2,75.4,65.1,84.9,80.1,377.7,75.54,Pass
+STU0283,Anay Oak,Female,17,Solapur,80.9,5.4,Graduate,84.7,91.2,91.8,77.7,93.4,438.8,87.76,Pass
+STU0284,Simon Tailor,Male,19,Nashik,97.6,6.8,Secondary,99.9,100,100,97.9,100,497.8,99.56,Pass
+STU0285,Yutika Biswas,Female,15,Mumbai,80.1,3,Secondary,55.9,54.7,61.9,53,51.9,277.4,55.48,Pass
+STU0286,Yachana Pant,Female,18,Pune,86.6,1.1,Higher Secondary,66.8,65.3,70.6,52.1,66.3,321.1,64.22,Pass
+STU0287,Raghav Dyal,Female,16,Pune,78.8,6,Primary,89.7,96.8,89.6,100,99.2,475.3,95.06,Pass
+STU0288,Kai Batta,Male,19,Nashik,62.8,3.1,Primary,76,77.9,70.9,80.6,79.9,385.3,77.06,Pass
+STU0289,Chakradev Thaker,Male,18,Kolhapur,58.7,5.2,No Formal,80.6,75.2,63.4,60.6,71.3,351.1,70.22,Pass
+STU0290,Falak Pathak,Female,16,Mumbai,72.4,1.4,Graduate,57.5,58.7,50.4,72.9,61.9,301.4,60.28,Pass
+STU0291,Gopal Dhawan,Male,17,Satara,75.2,5.1,No Formal,79.1,88.1,78.7,76.3,79.8,402,80.4,Pass
+STU0292,Kabir Kannan,Female,15,Kolhapur,68.9,3,No Formal,63.1,52.1,49,60.5,62.6,287.3,57.46,Pass
+STU0293,Odika Sankaran,Male,17,Pune,70,2.4,Postgraduate,70.6,73.2,72,67.6,77.7,361.1,72.22,Pass
+STU0294,Indrajit Srivastava,Male,16,Mumbai,64.2,1.8,No Formal,55,62.8,59.1,54,64.2,295.1,59.02,Pass
+STU0295,Bhanumati Pandit,Male,15,Nashik,95.3,6.4,Higher Secondary,90.7,92.3,70.3,76.2,88.1,417.6,83.52,Pass
+STU0296,Pavani Seshadri,Male,15,Pune,58.4,7.4,Secondary,94.6,86.1,100,98.4,100,479.1,95.82,Pass
+STU0297,Tamanna Sekhon,Male,15,Solapur,90.3,1.4,Graduate,69,63.3,61.8,60.7,51.5,306.3,61.26,Pass
+STU0298,Girindra Ghose,Female,19,Mumbai,92.4,4.8,Primary,85.2,100,100,98.2,96.7,480.1,96.02,Pass
+STU0299,Jalsa Barman,Female,17,Satara,89.1,1.6,Secondary,51.4,50.1,68.2,59.7,69.4,298.8,59.76,Pass
+STU0300,Ekta Cheema,Female,19,Satara,76,6.7,Postgraduate,100,95,90.4,96.6,100,482,96.4,Pass
+STU0301,Lila Majumdar,Female,19,Kolhapur,98.7,4.7,Secondary,93.7,93.5,87.4,81.7,88.9,445.2,89.04,Pass
+STU0302,Chakradev Balan,Male,15,Nashik,95.2,1.5,Graduate,77.2,71.8,79,50,64.5,342.5,68.5,Pass
+STU0303,Krishna Ray,Female,15,Mumbai,71.9,6.2,No Formal,91.3,100,100,100,100,491.3,98.26,Pass
+STU0304,Dhruv Karan,Male,17,Mumbai,63.3,2.1,Secondary,56.6,64.2,56.3,60.1,83.7,320.9,64.18,Pass
+STU0305,Jacob Palla,Male,17,Mumbai,73,1,Primary,45.4,44.6,58.4,44.9,63.4,256.7,51.34,Pass
+STU0306,Ojasvi Chaudhari,Male,16,Satara,58.9,3.7,Graduate,65.4,74.2,87,80.5,72,379.1,75.82,Pass
+STU0307,Gaurika Oza,Female,16,Nagpur,66,4.2,Graduate,71.7,76.5,57.3,74.5,74.4,354.4,70.88,Pass
+STU0308,Pranit Brar,Female,15,Kolhapur,72.3,5.5,Secondary,87.1,84.9,91.2,98.2,88.9,450.3,90.06,Pass
+STU0309,Balhaar Upadhyay,Male,19,Kolhapur,58.4,4.4,No Formal,68.4,76.1,77.9,77,75.3,374.7,74.94,Pass
+STU0310,Yauvani Goswami,Male,16,Solapur,63.8,5.6,No Formal,65.3,68,77.8,71.2,71,353.3,70.66,Pass
+STU0311,Advay Zachariah,Female,18,Nagpur,79.5,1.7,No Formal,59.5,50.1,64.7,45.2,56.9,276.4,55.28,Pass
+STU0312,Bhavna Mani,Female,15,Mumbai,74.2,5.2,Secondary,60.7,77.5,74,58.4,66.7,337.3,67.46,Pass
+STU0313,Hritik Karpe,Male,15,Nagpur,78.9,5.8,Primary,100,100,88.7,100,91,479.7,95.94,Pass
+STU0314,Netra Rama,Female,17,Kolhapur,76.3,3,Postgraduate,82.5,84.6,77.6,91.9,81.5,418.1,83.62,Pass
+STU0315,Ira Lal,Female,15,Nashik,74.2,6,Postgraduate,94.7,100,88.3,91.7,99.7,474.4,94.88,Pass
+STU0316,Logan Hayre,Female,19,Pune,99.2,7.3,Higher Secondary,84.1,99.3,82.9,96.6,100,462.9,92.58,Pass
+STU0317,Siya Atwal,Female,18,Kolhapur,66.4,1.2,Primary,44.9,39.9,62.6,57.5,59,263.9,52.78,Pass
+STU0318,Imaran Kurian,Male,15,Solapur,71.3,1.5,Graduate,64.1,61.5,53.9,39.5,56.6,275.6,55.12,Pass
+STU0319,Lopa Chadha,Male,16,Solapur,83.3,4.1,Secondary,81.7,80.4,83.7,78.9,76.6,401.3,80.26,Pass
+STU0320,Gaurika Palla,Female,17,Satara,70,6.2,Graduate,87.8,76.7,99.8,89.4,87.9,441.6,88.32,Pass
+STU0321,Alka Ranganathan,Male,19,Mumbai,57.7,4.2,Higher Secondary,64.1,63.7,58.6,58.1,72.8,317.3,63.46,Pass
+STU0322,Hemangini Upadhyay,Female,16,Kolhapur,92.8,3.8,Secondary,71.6,75.3,71.3,62,88.4,368.6,73.72,Pass
+STU0323,David Sarma,Female,16,Solapur,85.7,6,Higher Secondary,81.4,79.6,82.6,100,100,443.6,88.72,Pass
+STU0324,Radha Dhar,Male,17,Pune,58.9,3.7,Secondary,64,64.7,83.3,74.4,68.8,355.2,71.04,Pass
+STU0325,Aarnav Murty,Male,18,Mumbai,71.1,7,Primary,79.8,71.6,83.7,79.3,82.8,397.2,79.44,Pass
+STU0326,Adya Yohannan,Female,18,Kolhapur,57.2,4,No Formal,63.1,63.6,64.7,54.7,70.7,316.8,63.36,Pass
+STU0327,Ikshita Handa,Female,19,Mumbai,70.7,3.4,Higher Secondary,71.7,96.2,87.4,73.4,78.9,407.6,81.52,Pass
+STU0328,Isaiah Mutti,Male,18,Satara,93,2.1,Graduate,38.8,66.7,56.4,59.5,53,274.4,54.88,Pass
+STU0329,Abeer Panchal,Male,17,Nashik,96.6,7.2,Secondary,95.5,100,84.4,88.3,86.3,454.5,90.9,Pass
+STU0330,Veer Narang,Female,19,Satara,81,4.8,No Formal,99.3,100,86.1,99.2,89.8,474.4,94.88,Pass
+STU0331,Andrew Modi,Female,19,Kolhapur,88.3,5.6,Higher Secondary,80.6,98.8,99.4,100,100,478.8,95.76,Pass
+STU0332,Udyati Devan,Male,15,Aurangabad,88.5,7.9,Higher Secondary,100,100,99.8,99.7,100,499.5,99.9,Pass
+STU0333,Ekaja Raman,Male,17,Aurangabad,92.5,2.8,No Formal,67.1,55.3,68.9,60.9,82.9,335.1,67.02,Pass
+STU0334,Chakrika Mishra,Female,18,Kolhapur,55.9,3.8,No Formal,58.6,32.9,56.5,58.3,59,265.3,53.06,Pass
+STU0335,Ucchal Aggarwal,Male,17,Nagpur,66.5,3.6,Higher Secondary,62.6,79.1,76.6,76.6,83.8,378.7,75.74,Pass
+STU0336,Indrajit Chahal,Female,15,Satara,74.4,6.7,Graduate,88,100,98.6,86.7,100,473.3,94.66,Pass
+STU0337,Amol Bedi,Female,17,Kolhapur,94.2,4.2,Graduate,66.4,62.5,77.3,81.2,79.4,366.8,73.36,Pass
+STU0338,Ikshita Kothari,Female,17,Nashik,93.9,4.2,Higher Secondary,79.3,92.1,87.8,89.3,92.3,440.8,88.16,Pass
+STU0339,Andrew Gour,Male,17,Solapur,85.9,2.7,No Formal,79.4,79.8,64.8,68.3,77.5,369.8,73.96,Pass
+STU0340,Ishwar Ramanathan,Female,15,Pune,71.9,6.5,Postgraduate,96.7,92,94.8,91.3,98.1,472.9,94.58,Pass
+STU0341,Saanvi Jani,Male,18,Kolhapur,71.3,6,Graduate,74.8,84.8,87.4,82.8,68.9,398.7,79.74,Pass
+STU0342,Chaitanya Kunda,Female,15,Solapur,92.8,2,Secondary,62.2,63.2,83.5,64.6,79.4,352.9,70.58,Pass
+STU0343,Wridesh Dara,Male,19,Nashik,71.2,7.6,Higher Secondary,100,100,100,100,98.9,498.9,99.78,Pass
+STU0344,Yatan Venkataraman,Female,17,Nashik,66,4.2,Secondary,78.7,63.7,75.1,71.7,67.1,356.3,71.26,Pass
+STU0345,Zayan Reddy,Male,15,Nagpur,97.7,7.6,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0346,Chatresh Devi,Male,18,Nashik,67.5,4.6,Postgraduate,66.5,100,81.1,88.8,98.8,435.2,87.04,Pass
+STU0347,Gayathri Ravi,Male,17,Pune,60.2,6.3,Secondary,79.5,83.4,78.4,76,83.8,401.1,80.22,Pass
+STU0348,Upadhriti Gaba,Female,15,Kolhapur,96,5.1,Primary,74.5,93.5,75.9,83,85,411.9,82.38,Pass
+STU0349,Hamsini Thakkar,Female,17,Solapur,80.7,4.9,No Formal,87.5,80.4,94,80.7,92.4,435,87,Pass
+STU0350,Yauvani Sekhon,Female,18,Pune,90.2,6.5,Primary,88.3,100,100,90.6,74.5,453.4,90.68,Pass
+STU0351,Gaurika Dhillon,Female,16,Mumbai,82.3,4.6,Higher Secondary,72.4,82.9,80.5,74.5,81.4,391.7,78.34,Pass
+STU0352,Girindra Kanda,Female,16,Pune,78.4,5.5,Graduate,74.5,81.8,91.7,76.4,75.4,399.8,79.96,Pass
+STU0353,Bhanumati Tank,Female,18,Solapur,61.4,5.1,Postgraduate,93.4,92.1,72.1,89.5,87.4,434.5,86.9,Pass
+STU0354,Zilmil Pal,Female,18,Solapur,59.5,6.5,Higher Secondary,100,95.2,99,98.8,95.8,488.8,97.76,Pass
+STU0355,Amruta Tata,Female,19,Solapur,56.6,7.3,Primary,89.6,95.1,100,90.1,93.8,468.6,93.72,Pass
+STU0356,Kashish Keer,Female,15,Aurangabad,95.9,6.1,No Formal,100,94.1,99.1,100,100,493.2,98.64,Pass
+STU0357,Varenya Barad,Female,18,Satara,94.9,6.2,Graduate,84.6,100,95.3,92.7,100,472.6,94.52,Pass
+STU0358,Zaid Goda,Female,17,Nashik,76.6,5.7,Graduate,77.2,85.1,77.2,88.3,78.8,406.6,81.32,Pass
+STU0359,Raagini Choudhury,Male,17,Solapur,63.3,4.1,Primary,82.4,65.6,69.2,76.9,82.3,376.4,75.28,Pass
+STU0360,Elijah Bose,Male,15,Aurangabad,72.6,6.5,Secondary,94.5,100,92.4,81.5,95.9,464.3,92.86,Pass
+STU0361,Ojas Bal,Female,16,Aurangabad,98.1,3.9,Higher Secondary,86.2,99.5,73.6,79.8,91.7,430.8,86.16,Pass
+STU0362,Netra Bawa,Male,19,Pune,79.4,6,Higher Secondary,74.7,88.9,100,78.3,96.2,438.1,87.62,Pass
+STU0363,Anamika Dua,Female,16,Solapur,62.8,6,Higher Secondary,92.8,100,95.3,90.1,97.1,475.3,95.06,Pass
+STU0364,Ranveer Sodhi,Male,19,Aurangabad,63.5,3.9,Higher Secondary,84.3,70.5,72.4,69.9,86.4,383.5,76.7,Pass
+STU0365,Elijah Hora,Female,16,Nashik,79.7,7.8,Secondary,100,100,100,100,100,500,100,Pass
+STU0366,Dominic Natt,Female,16,Solapur,72.1,4.3,Graduate,69.1,78.2,79.5,73.3,73.3,373.4,74.68,Pass
+STU0367,Jalsa Saxena,Male,16,Nashik,90.4,3.2,Graduate,81.9,87.3,87.2,85.9,76.9,419.2,83.84,Pass
+STU0368,Gautami Chad,Male,17,Solapur,91.2,3.1,Graduate,80.9,79,70.6,85.6,78.2,394.3,78.86,Pass
+STU0369,Ekavir Suresh,Male,19,Kolhapur,63,7.5,Secondary,77.3,78.8,74,79.3,80.2,389.6,77.92,Pass
+STU0370,Ikshita Ganesh,Male,15,Nashik,56.3,4.5,Graduate,70.8,71.8,71.5,63.3,81.9,359.3,71.86,Pass
+STU0371,Ikbal Ranganathan,Male,18,Nagpur,83.7,5.5,Secondary,100,100,92,97.3,100,489.3,97.86,Pass
+STU0372,Chandresh Sem,Male,15,Mumbai,68.1,4.5,Graduate,61.3,83.5,86,74.2,86.4,391.4,78.28,Pass
+STU0373,Robert Ahluwalia,Male,18,Nashik,90,3.1,Postgraduate,72.1,74.6,73.2,79.6,72.2,371.7,74.34,Pass
+STU0374,Tara Shetty,Male,15,Mumbai,65.1,6,No Formal,87.1,79.2,98.2,92.3,83.4,440.2,88.04,Pass
+STU0375,Darsh Kohli,Male,19,Nagpur,71.3,4.7,Graduate,70.7,72.4,80.6,68.7,75.1,367.5,73.5,Pass
+STU0376,Harini Aurora,Male,19,Nashik,83.4,1.1,Primary,77.2,69.5,60.3,72.9,76.4,356.3,71.26,Pass
+STU0377,Yutika Chanda,Female,15,Nagpur,99.5,7.5,Graduate,100,100,100,99.2,99.1,498.3,99.66,Pass
+STU0378,Ekansh Reddy,Male,18,Solapur,99.8,7.7,No Formal,100,100,90.7,100,100,490.7,98.14,Pass
+STU0379,Ekanta Doshi,Female,17,Kolhapur,60.8,1.5,Postgraduate,58,64.7,74.7,66.8,75.2,339.4,67.88,Pass
+STU0380,Yutika Varty,Female,17,Pune,70.1,5.7,Postgraduate,85.2,79.6,86.5,78.4,89.3,419,83.8,Pass
+STU0381,Bhanumati Nayar,Female,15,Mumbai,73.4,2.1,Primary,84.6,86.2,91.5,79.7,87.7,429.7,85.94,Pass
+STU0382,Indali Agate,Female,17,Kolhapur,77.6,7.3,Graduate,100,92.2,100,100,100,492.2,98.44,Pass
+STU0383,Hiral Ben,Female,18,Nagpur,71.6,1.2,Primary,36.4,46.3,45.8,43.6,40.6,212.7,42.54,Pass
+STU0384,Devika Dhawan,Male,17,Kolhapur,57.9,2.4,Secondary,44.4,67.7,56.7,60.3,56,285.1,57.02,Pass
+STU0385,Adweta Soman,Female,17,Pune,72.3,2.7,Primary,60.6,70.5,69.3,74.3,60,334.7,66.94,Pass
+STU0386,Garima Barad,Female,15,Solapur,68.8,6.7,No Formal,91.5,100,100,100,93.2,484.7,96.94,Pass
+STU0387,Keya Singh,Female,19,Solapur,71.8,7.3,Graduate,100,98.8,98.3,100,100,497.1,99.42,Pass
+STU0388,Bimala Contractor,Male,16,Aurangabad,99.7,6.9,Primary,100,100,89.1,100,100,489.1,97.82,Pass
+STU0389,Lopa Batta,Female,19,Pune,79.8,5.1,Primary,83.2,98.5,86.6,92.1,99.3,459.7,91.94,Pass
+STU0390,Hitesh Banik,Male,15,Solapur,96.8,2.6,No Formal,75.4,55.4,72.8,56.6,82.5,342.7,68.54,Pass
+STU0391,Oni Chokshi,Male,17,Aurangabad,88,7,Primary,100,100,95.9,86.6,96.4,478.9,95.78,Pass
+STU0392,Atharv Yogi,Female,18,Satara,92.8,6.1,Secondary,100,100,100,100,100,500,100,Pass
+STU0393,Upma Dayal,Female,15,Kolhapur,82.7,5.9,Primary,100,88.3,100,100,96.9,485.2,97.04,Pass
+STU0394,Aradhana Sule,Female,18,Nashik,62.8,5.3,Secondary,82.8,76.1,82.2,83.9,93.7,418.7,83.74,Pass
+STU0395,Warhi Loyal,Female,17,Nashik,89.5,2.7,Postgraduate,75.4,64.7,69.7,82,65.8,357.6,71.52,Pass
+STU0396,Advika Gupta,Female,19,Kolhapur,80.8,7.1,Primary,96.2,90.9,76.6,99.3,89.4,452.4,90.48,Pass
+STU0397,Nitara Chander,Female,16,Nagpur,71.6,5.5,Secondary,78.8,85.9,88.9,70.5,88.3,412.4,82.48,Pass
+STU0398,Zarna Narula,Male,15,Solapur,96.2,2,Higher Secondary,66.1,68.7,58.7,68.7,69.6,331.8,66.36,Pass
+STU0399,Anamika Chandra,Female,18,Nagpur,92.3,6.3,Secondary,94.2,100,94.1,100,100,488.3,97.66,Pass
+STU0400,Janaki Mann,Male,19,Nagpur,81.6,2.7,Secondary,72.6,71.7,86,61,65.5,356.8,71.36,Pass
+STU0401,Oscar Badal,Female,17,Aurangabad,93.7,7.2,Primary,100,100,100,100,100,500,100,Pass
+STU0402,Unni Rama,Male,17,Mumbai,92,2.9,Postgraduate,74.6,78.5,78.7,73.3,87.9,393,78.6,Pass
+STU0403,Ayaan Puri,Female,17,Nagpur,56.4,3.5,Higher Secondary,67.3,69,62.1,62.1,62.4,322.9,64.58,Pass
+STU0404,William Chaudhry,Female,19,Nagpur,99,2.5,Higher Secondary,90.7,92.3,79.5,79.1,85.5,427.1,85.42,Pass
+STU0405,Udyati Narayanan,Male,16,Solapur,96.7,5.9,Primary,100,100,100,100,100,500,100,Pass
+STU0406,Baghyawati Korpal,Female,17,Pune,89.4,3.7,Graduate,88.9,81.3,84.7,86,90.1,431,86.2,Pass
+STU0407,Siya Sani,Male,19,Aurangabad,70.9,7.7,Secondary,85.5,100,99.8,81.5,86.9,453.7,90.74,Pass
+STU0408,Mahika Pai,Male,17,Pune,68.6,7.9,No Formal,100,100,100,95.1,98.4,493.5,98.7,Pass
+STU0409,Vedhika Golla,Female,18,Satara,65.2,4.9,Primary,79,82.4,87.1,73.2,76.1,397.8,79.56,Pass
+STU0410,Ishwar Singh,Female,19,Kolhapur,76.7,,Primary,91.3,84.4,87.9,80,82.8,426.4,85.28,Pass
+STU0411,Girish Sha,Female,17,Solapur,94.2,7.4,Primary,100,96.7,99.1,94,100,489.8,97.96,Pass
+STU0412,Vivaan Kumer,Female,18,Kolhapur,65.9,6.7,No Formal,89.1,91.9,83,89.8,94.8,448.6,89.72,Pass
+STU0413,Anvi Jha,Male,19,Mumbai,83.2,7.3,Postgraduate,100,96.9,100,93.4,97.2,487.5,97.5,Pass
+STU0414,Gautam Agarwal,Female,19,Satara,77.1,2.2,Secondary,71.8,63.2,55,63,63.4,316.4,63.28,Pass
+STU0415,Edhitha Narang,Female,17,Kolhapur,79.3,5.3,No Formal,81.7,95.1,94.6,82,83.6,437,87.4,Pass
+STU0416,Mekhala Mangal,Male,18,Pune,85.2,6.2,Graduate,74.7,80.6,83,58.5,90.6,387.4,77.48,Pass
+STU0417,Wriddhish Dara,Male,19,Nagpur,78.2,7.2,Graduate,88.2,100,86.5,87.7,87.5,449.9,89.98,Pass
+STU0418,Dhriti Dhillon,Male,15,Solapur,77,1.3,Secondary,78.2,70.2,79,72.2,82.7,382.3,76.46,Pass
+STU0419,Xalak Magar,Female,18,Solapur,75.9,6.7,Primary,89.9,96.4,81.6,99.7,91.7,459.3,91.86,Pass
+STU0420,Patrick Sama,Male,19,Solapur,58.8,7.7,Graduate,85.3,95.5,87.3,83.2,96.4,447.7,89.54,Pass
+STU0421,Chaitaly Karan,Male,19,Pune,59.7,3.8,Primary,67.9,62.3,52,57.3,68.1,307.6,61.52,Pass
+STU0422,Anmol Mittal,Female,18,Pune,93.6,4.3,Secondary,95.4,95.3,100,89.7,100,480.4,96.08,Pass
+STU0423,Zarna Patil,Female,15,Mumbai,61.3,3.2,Postgraduate,84.8,91.2,77.3,81.7,85.3,420.3,84.06,Pass
+STU0424,Yashodhara Goda,Female,15,Aurangabad,89.2,1.3,Graduate,47.1,77.9,41.5,54.8,43.1,264.4,52.88,Pass
+STU0425,Anvi Lala,Male,16,Aurangabad,73.8,7.1,Primary,98.9,100,100,94.2,88.7,481.8,96.36,Pass
+STU0426,Aayush Ravel,Female,15,Pune,73.3,2.9,Higher Secondary,54.9,62.4,61.5,65.4,63.3,307.5,61.5,Pass
+STU0427,Ethan Kari,Female,18,Mumbai,58.1,4.5,Secondary,67.9,75.9,68.7,65.3,73.5,351.3,70.26,Pass
+STU0428,Balendra Sura,Female,17,Aurangabad,96.6,1.6,Higher Secondary,74.1,55.3,73.9,70.9,70.2,344.4,68.88,Pass
+STU0429,Wazir Char,Female,18,Pune,65.1,6,Graduate,100,100,87.2,99.3,100,486.5,97.3,Pass
+STU0430,Panini Golla,Female,19,Solapur,91.8,2.8,No Formal,90.2,80.3,75.9,78.9,87,412.3,82.46,Pass
+STU0431,Jai Khanna,Female,18,Nagpur,,2.1,Secondary,65.8,65.9,50.5,64.1,69.4,315.7,63.14,Pass
+STU0432,Raghav Arora,Female,18,Mumbai,67.6,1.3,Primary,45.7,47.5,47.3,37.5,34.7,212.7,42.54,Pass
+STU0433,Hemani Contractor,Female,18,Nagpur,89.4,1.9,Graduate,81.7,76.4,88.4,68.8,78.4,393.7,78.74,Pass
+STU0434,Champak Nayar,Female,17,Mumbai,96.9,3,Higher Secondary,75.9,67.9,62.9,72.3,78.4,357.4,71.48,Pass
+STU0435,Dakshesh Sagar,Male,17,Kolhapur,85.1,3.6,Secondary,81.4,81.3,83,94.7,74.1,414.5,82.9,Pass
+STU0436,Ucchal Singhal,Male,17,Nagpur,95.2,6.4,No Formal,100,94.6,100,100,96.9,491.5,98.3,Pass
+STU0437,Yamini Pau,Female,15,Solapur,95.8,7.7,Primary,100,100,100,100,100,500,100,Pass
+STU0438,Geetika Manne,Male,15,Pune,69.5,2.8,Postgraduate,71.6,76.9,70.2,53.8,68.6,341.1,68.22,Pass
+STU0439,Kritika Palla,Female,16,Satara,72.4,1.2,No Formal,58.2,47.3,42.5,58.1,61.9,268,53.6,Pass
+STU0440,Mugdha Sura,Male,17,Mumbai,98,3.1,No Formal,88,81.6,79.8,84.9,82.9,417.2,83.44,Pass
+STU0441,Hardik Sem,Female,18,Kolhapur,80.2,4.3,Primary,98.2,90,94.2,88.5,93.5,464.4,92.88,Pass
+STU0442,Adya Merchant,Female,17,Pune,68.2,7.3,No Formal,86.8,87.7,81.5,86.2,87.8,430,86,Pass
+STU0443,Ekani Bath,Female,16,Pune,86,2.7,Secondary,78.5,64.2,74.3,72.3,67.4,356.7,71.34,Pass
+STU0444,Yutika Kothari,Male,16,Pune,99.2,5.5,Graduate,97.5,73.1,92.9,100,84.8,448.3,89.66,Pass
+STU0445,Oscar Kibe,Female,16,Kolhapur,68.2,7,No Formal,88.4,83.2,84.4,81.1,87.3,424.4,84.88,Pass
+STU0446,Leena Bhagat,Male,19,Pune,94.5,5.8,Primary,91.1,85.1,89,100,92.2,457.4,91.48,Pass
+STU0447,Ojasvi Johal,Female,18,Mumbai,68.3,4.4,No Formal,83.9,83.5,87.2,97.6,94.8,447,89.4,Pass
+STU0448,Vritti Khatri,Female,18,Pune,84.9,3.4,Secondary,88.2,88.9,75,78.5,81.8,412.4,82.48,Pass
+STU0449,Quincy Madan,Female,19,Satara,72,1.2,Higher Secondary,70.9,57.3,54.7,50.3,63.7,296.9,59.38,Pass
+STU0450,Sanya Mallick,Male,16,Nagpur,72,6.2,Secondary,77.7,68.4,85.1,63.9,82.6,377.7,75.54,Pass
+STU0451,Nidra Sabharwal,Male,17,Mumbai,62,4.9,No Formal,79.7,53.6,77.7,84.6,76.1,371.7,74.34,Pass
+STU0452,Tanmayi Bajaj,Female,19,Nashik,97.2,7.7,Primary,77,91.3,89.9,72.2,84.7,415.1,83.02,Pass
+STU0453,Qushi Sem,Female,16,Pune,86.4,4.3,No Formal,63.6,61.8,70.7,64.2,56.3,316.6,63.32,Pass
+STU0454,Kai Goel,Female,17,Satara,68.2,3,Graduate,80.3,81.4,83.6,90,84.6,419.9,83.98,Pass
+STU0455,Elijah Bhatti,Male,17,Kolhapur,78.9,2.3,Postgraduate,57.9,57.3,61.4,54.1,60.2,290.9,58.18,Pass
+STU0456,Isaac Mody,Male,18,Mumbai,57.7,6.3,No Formal,78,84.4,91.6,97,91.7,442.7,88.54,Pass
+STU0457,Nidhi Desai,Male,16,Pune,95.2,6.4,No Formal,99.4,100,100,92.3,100,491.7,98.34,Pass
+STU0458,Adya Deo,Female,18,Mumbai,87.5,4,Graduate,75.6,62.2,73.3,61.8,64.8,337.7,67.54,Pass
+STU0459,Kashvi Khatri,Male,16,Kolhapur,74.2,7.9,Primary,100,89.2,100,100,100,489.2,97.84,Pass
+STU0460,Alexander Ravel,Male,16,Mumbai,85.9,7.9,Graduate,100,100,100,100,100,500,100,Pass
+STU0461,Wyatt Ram,Male,17,Mumbai,90.8,1,Higher Secondary,55.6,86.3,53.9,74.8,58.4,329,65.8,Pass
+STU0462,Pranav Sidhu,Female,15,Pune,85.9,3.3,Postgraduate,94.9,79.4,80,89.9,75.7,419.9,83.98,Pass
+STU0463,Pavani Raval,Male,17,Satara,79.7,1.1,Primary,53.3,30.3,47,54.6,64.4,249.6,49.92,Pass
+STU0464,Elijah Bhagat,Female,18,Pune,77.3,4.5,Secondary,68.9,86.3,72,77.8,90.1,395.1,79.02,Pass
+STU0465,Warhi Walia,Female,16,Satara,64.9,2.9,Graduate,73,88,66.2,73.3,74.5,375,75,Pass
+STU0466,Gautami Zachariah,Male,15,Aurangabad,72.4,4.3,Graduate,82.7,83.1,76.3,91.5,80.1,413.7,82.74,Pass
+STU0467,Kala Dubey,Male,17,Mumbai,55.1,3.8,Postgraduate,51.6,67.8,52.9,55.5,69.1,296.9,59.38,Pass
+STU0468,Bhanumati Biswas,Male,19,Nagpur,80.7,7.1,Graduate,84.7,83.2,85.6,100,89.9,443.4,88.68,Pass
+STU0469,Jyoti Buch,Male,17,Solapur,86.8,2.3,Secondary,60.9,58.7,77.9,79.4,88.9,365.8,73.16,Pass
+STU0470,Azaan Kar,Male,18,Solapur,62.9,,No Formal,64.1,74.7,47.1,79.5,69.4,334.8,66.96,Pass
+STU0471,Kavya Parekh,Male,17,Kolhapur,98,4.6,No Formal,100,89.9,88.6,100,100,478.5,95.7,Pass
+STU0472,Ranveer Mann,Female,15,Kolhapur,68.6,3.3,Graduate,81.6,55.5,83,74.2,74.6,368.9,73.78,Pass
+STU0473,Gaurika Johal,Female,19,Mumbai,69.4,7.4,Higher Secondary,98.7,95.8,100,94.5,91.3,480.3,96.06,Pass
+STU0474,Reva Jayaraman,Male,19,Pune,81.8,6.8,,68.1,78.2,84.9,81.3,92.2,404.7,80.94,Pass
+STU0475,Amol Kota,Male,15,Aurangabad,56.8,5.9,No Formal,86.7,84.7,96.3,83.6,78.2,429.5,85.9,Pass
+STU0476,Harsh Palla,Female,19,Nagpur,70.7,1.9,Secondary,71.8,46.8,50,72.7,57.1,298.4,59.68,Pass
+STU0477,Luke Ramaswamy,Female,18,Satara,60.9,3.4,No Formal,70.5,65.4,52.7,71.3,68.4,328.3,65.66,Pass
+STU0478,Nakul Dhar,Female,16,Pune,87.2,6.6,No Formal,89.9,72.1,86.9,90.6,98.6,438.1,87.62,Pass
+STU0479,Fariq Rastogi,Female,19,Nagpur,82.8,5.6,Primary,78.1,76.3,81.2,84.1,77.2,396.9,79.38,Pass
+STU0480,Udarsh Jain,Female,15,Nagpur,80.8,4.4,Higher Secondary,81.8,79.4,74.8,79.2,83.4,398.6,79.72,Pass
+STU0481,Yash Bandi,Female,16,Mumbai,80,1.7,Postgraduate,78.2,67.3,75.5,70.5,79.9,371.4,74.28,Pass
+STU0482,Farhan Raval,Female,18,Solapur,55.8,7.1,No Formal,78.2,71.1,81.5,99.5,94.5,424.8,84.96,Pass
+STU0483,Mitesh Saxena,Male,19,Solapur,78.7,3.3,No Formal,68.3,68.8,69.5,62.2,69.7,338.5,67.7,Pass
+STU0484,Ati Bhagat,Male,17,Satara,94,2.5,Primary,73.8,70.9,84.8,69.5,89.5,388.5,77.7,Pass
+STU0485,Fariq Rattan,Female,15,Kolhapur,99.9,7.2,No Formal,100,100,100,100,100,500,100,Pass
+STU0486,Ansh Venkataraman,Female,19,Nagpur,75.7,7.5,Secondary,73.1,97.2,92.6,88,98.3,449.2,89.84,Pass
+STU0487,Vasudha Mandal,Female,19,Kolhapur,92,5.5,Secondary,86,83.9,88.8,79.7,93.3,431.7,86.34,Pass
+STU0488,Parth Sani,Female,19,Solapur,64.5,5.8,Postgraduate,79.7,77.4,98,87.6,88.8,431.5,86.3,Pass
+STU0489,Ekaraj Jaggi,Male,15,Mumbai,90.1,1.1,Postgraduate,80.1,87.7,77.9,76.1,72.2,394,78.8,Pass
+STU0490,Andrew Dugar,Male,16,Kolhapur,91.8,5.5,No Formal,91.6,88,95.4,87.7,83.5,446.2,89.24,Pass
+STU0491,Vaishnavi Sastry,Male,16,Pune,74.8,1.4,Secondary,67,71.5,63.6,77.9,61.5,341.5,68.3,Pass
+STU0492,Krishna Mital,Male,19,Pune,91.2,5.3,Graduate,78.8,79.8,93.4,80.6,77,409.6,81.92,Pass
+STU0493,Warjas Chaudhari,Female,15,Pune,90.2,3.7,Graduate,68.9,69.1,83.2,64.9,82.4,368.5,73.7,Pass
+STU0494,Vihaan Soman,Female,15,Kolhapur,70,3.5,No Formal,85.3,81.6,73.4,71,79.4,390.7,78.14,Pass
+STU0495,Ria Pal,Male,16,Satara,67.7,3,Postgraduate,88.6,83.7,82.7,79.9,68.5,403.4,80.68,Pass
+STU0496,Nitara Naik,Male,18,Kolhapur,58.9,4.2,Postgraduate,79.1,64.9,59,84.2,71.3,358.5,71.7,Pass
+STU0497,Oviya Subramanian,Male,18,Kolhapur,91.6,7.2,Postgraduate,99.8,100,98.8,96.9,97.6,493.1,98.62,Pass
+STU0498,Ishanvi Samra,Female,17,Pune,59.6,6.9,Primary,86.9,65.7,78.5,84.7,83.6,399.4,79.88,Pass
+STU0499,Advay Kakar,Female,15,Solapur,58.2,2.7,Secondary,61.1,53.7,70.6,85.8,76.1,347.3,69.46,Pass
+STU0500,Vihaan Thaman,Female,18,Pune,76.6,4.5,Higher Secondary,79.3,80.7,77.9,89.3,89.9,417.1,83.42,Pass
+STU0501,Maanas Sabharwal,Female,15,Nagpur,74.1,5.9,Higher Secondary,90.1,91.7,96.2,84.3,100,462.3,92.46,Pass
+STU0502,Farhan Dash,Male,15,Solapur,94.4,5.3,Postgraduate,89.5,81.3,87.8,71.8,93,423.4,84.68,Pass
+STU0503,David Savant,Female,15,Nagpur,92.3,3.5,Primary,66.2,62.1,71.1,58.1,73.8,331.3,66.26,Pass
+STU0504,Irya Doshi,Female,19,Satara,64.6,3.9,Primary,78.6,69.7,87.5,69.1,73.6,378.5,75.7,Pass
+STU0505,Kiaan Contractor,Male,15,Pune,89.3,2.4,Postgraduate,65.5,49.5,75,81.8,71.8,343.6,68.72,Pass
+STU0506,Priya Rattan,Male,18,Satara,62.8,3.9,Graduate,81.1,73.7,82.4,85.2,93.6,416,83.2,Pass
+STU0507,Triya Krishnamurthy,Female,15,Pune,87,6.8,Secondary,91.3,100,100,90,97.5,478.8,95.76,Pass
+STU0508,Kiaan Dave,Male,16,Kolhapur,83,6.4,Higher Secondary,90.5,100,100,98.9,96,485.4,97.08,Pass
+STU0509,Amara Sachdeva,Male,19,Solapur,64.8,4.8,No Formal,78.3,91.4,85.8,74.6,89.9,420,84,Pass
+STU0510,Chanchal Prashad,Male,15,Satara,89.1,4.9,Primary,87.2,87.8,79.7,93.1,82.1,429.9,85.98,Pass
+STU0511,Nakul Sarma,Male,19,Nagpur,73.6,6,Postgraduate,93.9,95.6,74.6,93.3,90.2,447.6,89.52,Pass
+STU0512,Qushi Pant,Male,16,Kolhapur,69,5.1,Higher Secondary,73,89.5,67,83.3,67.1,379.9,75.98,Pass
+STU0513,Pooja Rau,Male,16,Satara,92.8,7.2,Graduate,100,87.8,100,100,100,487.8,97.56,Pass
+STU0514,Janaki Tella,Male,18,Pune,86.4,2.3,Secondary,68.1,72.7,59.8,70.3,68,338.9,67.78,Pass
+STU0515,Azaan Madan,Female,18,Nagpur,99.1,1.8,Postgraduate,85.1,79.7,85.2,81.6,90.4,422,84.4,Pass
+STU0516,Geetika Garde,Male,16,Pune,61.3,1.1,No Formal,60.1,45.1,54.6,48.2,50.1,258.1,51.62,Pass
+STU0517,Rayaan Pal,Male,18,Nashik,55.4,7.4,Graduate,90.6,100,100,100,100,490.6,98.12,Pass
+STU0518,Jeevika Jani,Female,19,Pune,64.1,7.6,Higher Secondary,91.8,100,94,99.8,89.7,475.3,95.06,Pass
+STU0519,Amol Chauhan,Female,19,Mumbai,89.3,7.9,Postgraduate,94.9,100,100,100,100,494.9,98.98,Pass
+STU0520,Jeet Raja,Male,15,Kolhapur,63.8,2,No Formal,39,45.4,30.9,33.5,49.2,198,39.6,Fail
+STU0521,Warinder Chana,Male,17,Kolhapur,74.2,2.6,Secondary,59.6,53.3,57.8,55.5,60.7,286.9,57.38,Pass
+STU0522,Ayushman Brahmbhatt,Male,15,Nashik,,7.3,Postgraduate,76.9,81.7,84.2,71.6,76.2,390.6,78.12,Pass
+STU0523,Lohit Biswas,Male,17,Nashik,56.6,1.2,Higher Secondary,56.7,76.7,62.1,68.8,58.9,323.2,64.64,Pass
+STU0524,Utkarsh Lad,Female,18,Nashik,81.8,1.1,No Formal,47.8,61,53.5,56.7,53,272,54.4,Pass
+STU0525,Aryan Krish,Male,15,Satara,95.1,7.3,Postgraduate,100,100,100,100,100,500,100,Pass
+STU0526,Yash Bhavsar,Male,17,Mumbai,95.2,4.8,Primary,100,96.8,93.4,79.4,97.2,466.8,93.36,Pass
+STU0527,Jai Deol,Male,18,Solapur,96.1,3.1,Primary,75,83.7,73.7,69.7,62.4,364.5,72.9,Pass
+STU0528,Krishna Sangha,Male,19,Satara,77.5,2,No Formal,53.7,47.2,53,44.8,52.2,250.9,50.18,Pass
+STU0529,Urvi Kadakia,Female,16,Solapur,61.8,7.9,Graduate,100,97.9,92.1,100,100,490,98,Pass
+STU0530,Saanvi Pandey,Male,19,Pune,91.4,4.8,Secondary,81.4,63.9,90.1,64,76.1,375.5,75.1,Pass
+STU0531,Fariq Shankar,Male,15,Satara,91.4,1.1,No Formal,62.8,51.8,52.9,56.7,53.5,277.7,55.54,Pass
+STU0532,Sneha Kamdar,Female,16,Kolhapur,79.7,4.1,Postgraduate,83.5,62.8,92.7,82.6,85.1,406.7,81.34,Pass
+STU0533,Januja Golla,Female,19,Satara,73.1,5.8,Primary,80.2,79.9,64,78.1,79,381.2,76.24,Pass
+STU0534,Fitan Sandhu,Male,16,Solapur,56.9,4.1,Secondary,74.9,73.5,75.7,75,86.5,385.6,77.12,Pass
+STU0535,Michael Narayan,Male,17,Mumbai,68,5.7,Graduate,85.3,71.2,92.5,100,71.4,420.4,84.08,Pass
+STU0536,Zayyan Mannan,Male,17,Solapur,97.5,1.6,Higher Secondary,85.8,76.8,58.5,72.9,73.1,367.1,73.42,Pass
+STU0537,Wahab Kala,Male,18,Kolhapur,92.6,2.4,Primary,68.5,68.8,78.1,70.3,76.7,362.4,72.48,Pass
+STU0538,George Jha,Female,15,Pune,67.3,7.6,Secondary,92.3,100,99.7,100,100,492,98.4,Pass
+STU0539,Chatura Rajan,Female,19,Solapur,71.6,6.4,Primary,100,100,100,98.3,100,498.3,99.66,Pass
+STU0540,Yuvraj Deep,Male,19,Solapur,68.5,2.7,Secondary,64.2,58.8,58,58.8,54.8,294.6,58.92,Pass
+STU0541,Chatresh Nagar,Female,18,Nashik,94.3,3.3,Primary,87.6,79.4,90.8,79.6,83.5,420.9,84.18,Pass
+STU0542,Noah Cherian,Female,18,Aurangabad,59.7,3.1,No Formal,70.5,68.9,42.7,58.4,59.7,300.2,60.04,Pass
+STU0543,Vrishti Wable,Female,15,Mumbai,97.9,1.9,Higher Secondary,53.6,46.8,57.2,53.3,54,264.9,52.98,Pass
+STU0544,Wakeeta Bhasin,Male,16,Nashik,94.3,2.8,Graduate,79.3,77.6,66,86.7,86.7,396.3,79.26,Pass
+STU0545,Avi Rana,Female,16,Aurangabad,59.9,2.4,Secondary,68.5,73.3,66.5,68.2,72.6,349.1,69.82,Pass
+STU0546,Panini Doshi,Female,18,Nashik,59.4,3.2,Postgraduate,72.2,68.6,68.3,71.3,66.7,347.1,69.42,Pass
+STU0547,Brijesh Bumb,Male,17,Mumbai,62.5,5.1,No Formal,67,84.6,84,86.2,89.4,411.2,82.24,Pass
+STU0548,Omisha Narula,Male,18,Nashik,84.5,6.2,No Formal,95.7,89.5,100,96.7,100,481.9,96.38,Pass
+STU0549,Oeshi Nadkarni,Male,18,Aurangabad,85.5,1.9,Graduate,66.5,68,75,59.8,76.7,346,69.2,Pass
+STU0550,Anirudh Sarkar,Male,19,Nagpur,76.8,5.7,Graduate,90.5,100,93.6,100,100,484.1,96.82,Pass
+STU0551,Ganga Amble,Male,16,Solapur,67.8,1.9,Graduate,53.3,65.3,64.4,59.5,73.6,316.1,63.22,Pass
+STU0552,Bhavika Dhawan,Male,17,Mumbai,65,7.2,Primary,78.9,70.4,65.6,77.2,83.2,375.3,75.06,Pass
+STU0553,Bina Kamdar,Male,18,Mumbai,61.6,2,Secondary,68.1,73.9,61.1,61.2,63.3,327.6,65.52,Pass
+STU0554,Keya Hayer,Female,15,Kolhapur,89.5,6.2,Primary,99.8,100,84.4,92.5,100,476.7,95.34,Pass
+STU0555,Chatresh Patla,Male,15,Aurangabad,79.7,4.5,Primary,74.8,81.7,68.8,80.9,76.5,382.7,76.54,Pass
+STU0556,Liam Khurana,Female,15,Solapur,96.9,2.4,Secondary,68.4,77.5,77.2,63.1,83.5,369.7,73.94,Pass
+STU0557,Unnati Muni,Male,19,Satara,88.7,5.8,Higher Secondary,84.6,80.6,76.2,88.3,94.1,423.8,84.76,Pass
+STU0558,Ria Mannan,Male,17,Kolhapur,55.7,4.9,No Formal,71.6,63.4,73.2,82.1,74.2,364.5,72.9,Pass
+STU0559,Manthan Comar,Female,15,Nagpur,65.1,7.9,Graduate,72.1,79.2,68.7,89,88.9,397.9,79.58,Pass
+STU0560,Unni Vig,Female,18,Nashik,56.4,7.2,No Formal,100,83,88.3,85,100,456.3,91.26,Pass
+STU0561,Hamsini Magar,Male,16,Aurangabad,88.6,4.3,Secondary,93,89.4,85.4,85.1,95.7,448.6,89.72,Pass
+STU0562,Bhavani Kar,Male,17,Pune,94,5.2,No Formal,80.6,78.1,81.5,76.3,85.2,401.7,80.34,Pass
+STU0563,Tamanna Ramakrishnan,Male,18,Mumbai,71.1,6.8,Secondary,100,100,94.1,100,100,494.1,98.82,Pass
+STU0564,Yutika Kata,Male,16,Nagpur,81.7,7.5,Primary,97.3,100,98.6,100,97.6,493.5,98.7,Pass
+STU0565,Owen Nagar,Male,15,Nagpur,64.4,4,Postgraduate,68.5,71.7,65.3,62.5,64.8,332.8,66.56,Pass
+STU0566,Gaurika Mohan,Male,19,Satara,76.8,7.2,Postgraduate,85.5,88.2,92.6,85.8,97,449.1,89.82,Pass
+STU0567,Krishna Ramakrishnan,Male,16,Nashik,91.4,7.6,Higher Secondary,91.9,87.1,90.9,97.8,88.2,455.9,91.18,Pass
+STU0568,Anvi Loke,Male,16,Pune,64.9,7,No Formal,78,93.4,75,82.3,97.4,426.1,85.22,Pass
+STU0569,Dalaja Rastogi,Female,16,Mumbai,60.5,1.2,No Formal,65,46.7,53.4,42.8,61.3,269.2,53.84,Pass
+STU0570,Upkaar Soman,Female,19,Nagpur,95.9,4.2,Secondary,81.8,74.6,64,75.6,86.1,382.1,76.42,Pass
+STU0571,Abha Basak,Female,18,Nashik,99.6,1.2,No Formal,46.9,56.9,59.3,58.9,50.4,272.4,54.48,Pass
+STU0572,Ucchal Anne,Female,18,Solapur,96.7,7.3,No Formal,98.4,100,100,94,100,492.4,98.48,Pass
+STU0573,Yagnesh Patla,Female,19,Pune,55.3,2.1,Primary,44.7,55.8,58.2,55,70.7,284.4,56.88,Pass
+STU0574,Anthony Kaul,Male,15,Pune,69.1,7.5,Higher Secondary,92,75.2,87.2,74.1,90.1,418.6,83.72,Pass
+STU0575,Darsh Borra,Female,19,Kolhapur,93.8,1.8,Postgraduate,65.9,82.4,76.1,86.2,76.2,386.8,77.36,Pass
+STU0576,Balveer Khalsa,Male,18,Mumbai,75.8,7.6,Primary,98.1,100,100,100,100,498.1,99.62,Pass
+STU0577,Leena Ratta,Male,18,Nashik,66.6,1.2,Secondary,63.2,66.9,52.9,52.5,60.2,295.7,59.14,Pass
+STU0578,Mohini Misra,Female,19,Mumbai,79,1.7,Higher Secondary,61.2,49.1,53,46,48.2,257.5,51.5,Pass
+STU0579,Lila Bhattacharyya,Male,15,Solapur,78.1,1.8,No Formal,69.4,68,76.2,73.7,81.3,368.6,73.72,Pass
+STU0580,Ayushman Kaur,Male,18,Kolhapur,80.8,1.9,Postgraduate,72.8,74.5,67.3,66,73.9,354.5,70.9,Pass
+STU0581,Balendra Shanker,Male,18,Nagpur,97,6.2,Primary,84.2,90.4,100,80.1,83.2,437.9,87.58,Pass
+STU0582,Darsh Kakar,Female,15,Pune,72.1,1.3,Primary,65.5,47.2,44.8,50.3,47.7,255.5,51.1,Pass
+STU0583,Vihaan Keer,Male,19,Solapur,77.8,4.8,No Formal,92.2,100,97.2,92.9,100,482.3,96.46,Pass
+STU0584,Nikita Ram,Female,15,Satara,99.2,7.8,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0585,Zilmil Lad,Female,15,Aurangabad,73.7,2.2,Higher Secondary,68.5,62.2,63,61.7,76.5,331.9,66.38,Pass
+STU0586,Hemang Kari,Female,16,Nagpur,87.9,1.7,Graduate,91.6,67.9,78.5,63.9,86.9,388.8,77.76,Pass
+STU0587,Bachittar Parmer,Female,17,Mumbai,79.3,6.9,Postgraduate,85.1,87.4,100,100,99.7,472.2,94.44,Pass
+STU0588,Hemangini Ganesh,Male,15,Mumbai,79.4,6.1,No Formal,100,100,100,98.5,99.7,498.2,99.64,Pass
+STU0589,Damini Kapadia,Female,17,Pune,94.2,4,Primary,92.7,100,99.3,100,100,492,98.4,Pass
+STU0590,Rajata Mane,Female,15,Kolhapur,98.2,8,Primary,100,100,100,100,100,500,100,Pass
+STU0591,Eiravati Buch,Female,16,Kolhapur,87.2,4.5,No Formal,100,86.3,83.5,96.5,95.9,462.2,92.44,Pass
+STU0592,Faraj Choudhry,Male,15,Mumbai,91.6,1.4,Postgraduate,64,60.1,51.3,67.8,76.5,319.7,63.94,Pass
+STU0593,Vamakshi Dash,Male,16,Nagpur,68.9,2.7,Primary,70.6,79.3,75.1,80.5,81.4,386.9,77.38,Pass
+STU0594,Sudiksha Jha,Female,15,Mumbai,89.5,7.3,Higher Secondary,100,100,98.1,100,100,498.1,99.62,Pass
+STU0595,Nandini Sahni,Female,16,Pune,58.2,6.1,Higher Secondary,78.5,73.8,85.2,90.2,83.2,410.9,82.18,Pass
+STU0596,Upkaar Palan,Male,15,Nashik,93.6,6,Graduate,97,100,99.6,100,100,496.6,99.32,Pass
+STU0597,Victor Bhargava,Female,17,Satara,89.9,7.8,Postgraduate,100,100,100,100,100,500,100,Pass
+STU0598,Manya Thakkar,Male,16,Pune,86.9,7.7,No Formal,98.4,99.8,91.2,100,100,489.4,97.88,Pass
+STU0599,Qushi Bedi,Female,15,Nashik,99.9,3.2,No Formal,79.8,70.6,92,84.2,92.4,419,83.8,Pass
+STU0600,Shivansh Wali,Male,17,Mumbai,68,5.1,No Formal,94.4,88.5,96.3,88.5,88.6,456.3,91.26,Pass
+STU0601,Udant Swaminathan,Male,19,Solapur,63.4,5,No Formal,91.1,63.2,78.8,83.6,91.3,408,81.6,Pass
+STU0602,Bahadurjit Sinha,Female,16,Nashik,81,7.3,No Formal,94.8,94,89.3,97,96.7,471.8,94.36,Pass
+STU0603,Jhalak Parmar,Male,18,Mumbai,76.1,3.8,Higher Secondary,72.6,70.3,57.2,69.7,70.5,340.3,68.06,Pass
+STU0604,Omisha Divan,Male,16,Solapur,85,6.3,Secondary,99.2,100,87,92,100,478.2,95.64,Pass
+STU0605,Ishaan Soman,Male,19,Satara,57,6.8,Graduate,77.5,70.5,69.8,81.8,84.4,384,76.8,Pass
+STU0606,Watika Ramakrishnan,Male,16,Satara,88.9,1.3,Postgraduate,54,52.2,41.8,49.8,54.2,252,50.4,Pass
+STU0607,Chavvi Gade,Female,17,Pune,91,2.7,Postgraduate,81.5,68.9,78.5,63.5,89.1,381.5,76.3,Pass
+STU0608,Baghyawati Wagle,Female,18,Nagpur,65.3,5,Postgraduate,73.6,61.8,71.3,76.4,94.2,377.3,75.46,Pass
+STU0609,Robert Dhillon,Female,17,Nashik,99.8,3.3,No Formal,84.4,70.3,84.3,85.8,82.7,407.5,81.5,Pass
+STU0610,Ayushman Munshi,Female,19,Solapur,67.8,3.7,Primary,67.7,68.8,51.3,55.2,71.6,314.6,62.92,Pass
+STU0611,Wridesh Luthra,Male,19,Pune,96.2,2.5,Postgraduate,59.6,74.3,61.7,64,73.1,332.7,66.54,Pass
+STU0612,Kabir Naik,Male,18,Nashik,67.1,7.3,Higher Secondary,100,82.4,93.6,93.6,90.7,460.3,92.06,Pass
+STU0613,Bakhshi Kota,Female,19,Aurangabad,75.8,3.8,Postgraduate,81,75.9,60,69.4,79.1,365.4,73.08,Pass
+STU0614,Aarna Hegde,Female,17,Aurangabad,97.7,7.8,No Formal,100,96.5,100,100,100,496.5,99.3,Pass
+STU0615,Ronith Dugar,Female,18,Nashik,82.5,3.1,Graduate,69.2,81.7,65.4,63.3,69.9,349.5,69.9,Pass
+STU0616,Elijah Sarin,Female,18,Nagpur,81.5,4.6,Postgraduate,91.6,71.9,76.8,85.2,78.5,404,80.8,Pass
+STU0617,Agastya Padmanabhan,Male,16,Solapur,62.8,3.1,Primary,53,65.1,60.2,61.3,70.8,310.4,62.08,Pass
+STU0618,Frederick Padmanabhan,Female,17,Pune,95.4,4,Primary,86.4,93.5,86.7,73.9,87.1,427.6,85.52,Pass
+STU0619,Charita Luthra,Female,17,Nagpur,96,2.9,Graduate,70.7,61.8,56.9,66.1,71.8,327.3,65.46,Pass
+STU0620,Amaira Nazareth,Male,18,Solapur,76.9,4.2,No Formal,69.1,84.5,69.8,70.6,85.9,379.9,75.98,Pass
+STU0621,Xiti Manda,Female,19,Solapur,91.9,2.4,Higher Secondary,76.7,72.2,83,78.1,77.1,387.1,77.42,Pass
+STU0622,Parth Chanda,Male,19,Aurangabad,76.4,3,Higher Secondary,65.9,70.7,71,75,83.1,365.7,73.14,Pass
+STU0623,Vrishti Raval,Female,18,Solapur,83.9,6.3,No Formal,86.2,100,100,100,100,486.2,97.24,Pass
+STU0624,Chavvi Sabharwal,Male,17,Pune,63.6,5,Primary,84.4,88.2,94.4,87,85.3,439.3,87.86,Pass
+STU0625,Viraj Walla,Male,15,Pune,67,4.1,Postgraduate,61.6,71.6,59.5,65.8,65.4,323.9,64.78,Pass
+STU0626,Victor Choudhury,Female,18,Aurangabad,78.5,3.1,Graduate,76.5,70.7,81.9,86.7,91.4,407.2,81.44,Pass
+STU0627,Gautam Mann,Female,18,Pune,99.1,6.5,Graduate,92.7,100,100,92.2,100,484.9,96.98,Pass
+STU0628,Faqid Ben,Female,17,Aurangabad,88.9,1,Postgraduate,74.6,55.3,60.1,59.7,63.5,313.2,62.64,Pass
+STU0629,Leena Dhar,Female,15,Nashik,81.2,3.6,No Formal,75.4,71.8,80.3,68.1,70.8,366.4,73.28,Pass
+STU0630,Hemal Rajagopalan,Male,15,Kolhapur,82.1,3.3,No Formal,86.7,78.3,100,77.7,85.2,427.9,85.58,Pass
+STU0631,Falak Rege,Female,15,Mumbai,73.8,7.7,Postgraduate,95.5,94,100,100,100,489.5,97.9,Pass
+STU0632,Abha Mitter,Male,19,Satara,61.2,2.7,Secondary,67.4,79.6,72.6,58.3,67.7,345.6,69.12,Pass
+STU0633,Shravya Rege,Female,15,Mumbai,75,8,Graduate,90.6,77.2,90.9,95.9,92.4,447,89.4,Pass
+STU0634,Christopher Sule,Female,16,Aurangabad,59.1,1.3,Primary,46,67,47.7,52.7,53.8,267.2,53.44,Pass
+STU0635,Wyatt Patel,Female,18,Kolhapur,97.5,7.7,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0636,Anirudh Patla,Male,16,Satara,89.1,1.3,Primary,56.7,50.3,57.5,50.6,65.3,280.4,56.08,Pass
+STU0637,Rachita Toor,Female,15,Nagpur,59.7,4.2,Graduate,69.2,70.6,82.5,72.6,81.3,376.2,75.24,Pass
+STU0638,Damyanti Raja,Male,19,Kolhapur,73.4,7.5,Postgraduate,89.9,100,91.9,81.7,100,463.5,92.7,Pass
+STU0639,Krishna Gole,Female,19,Nashik,72.8,3.7,No Formal,77.2,91.6,87,88.5,80.5,424.8,84.96,Pass
+STU0640,Ryan Kapur,Female,18,Nagpur,71,5.7,Higher Secondary,83.2,82.6,88.9,89,100,443.7,88.74,Pass
+STU0641,Ishwar Tata,Male,18,Pune,96,5.7,No Formal,95.3,100,100,100,97.7,493,98.6,Pass
+STU0642,Jatin Dara,Male,19,Kolhapur,95.4,4.6,Postgraduate,91.5,82.5,91.8,100,95.7,461.5,92.3,Pass
+STU0643,Varsha Bhagat,Female,19,Pune,55.3,5.2,No Formal,74.8,59.3,69,66.1,65.7,334.9,66.98,Pass
+STU0644,Andrew Karnik,Female,17,Mumbai,70.9,7.7,Postgraduate,91.2,86.3,90.6,91.4,100,459.5,91.9,Pass
+STU0645,Dominic Karnik,Female,19,Mumbai,70.7,6.4,No Formal,98.3,100,85.5,92.2,92.7,468.7,93.74,Pass
+STU0646,Amol Chaudhari,Female,15,Kolhapur,55.6,3.8,Higher Secondary,50.6,47.4,59.5,67.5,70.2,295.2,59.04,Pass
+STU0647,Lakshmi Baria,Male,17,Solapur,62.9,3.2,Graduate,60.9,41.7,74.8,51,66.2,294.6,58.92,Pass
+STU0648,Falan Khatri,Female,18,Solapur,73.5,4.3,No Formal,93.4,82.5,100,87.3,100,463.2,92.64,Pass
+STU0649,Praneel Merchant,Female,16,Pune,60.7,7.3,Primary,86.2,86.1,76.4,89.5,83.3,421.5,84.3,Pass
+STU0650,Arunima Deshpande,Female,19,Nashik,80.1,2.5,Graduate,67.5,79.7,54.5,75.9,77,354.6,70.92,Pass
+STU0651,Garima Hayre,Male,15,Pune,62.2,6.9,No Formal,89.3,91.9,86.1,95.4,100,462.7,92.54,Pass
+STU0652,Harita Lad,Male,19,Kolhapur,61.3,5.7,No Formal,76.3,65.9,68.7,84.1,84.1,379.1,75.82,Pass
+STU0653,Widisha Bali,Male,15,Mumbai,63.5,1.4,No Formal,55.8,62.1,46.4,56,59.8,280.1,56.02,Pass
+STU0654,Azad Narula,Male,19,Aurangabad,71,1.2,No Formal,70.8,51.3,71.2,72.4,68.1,333.8,66.76,Pass
+STU0655,Yash Parsa,Male,19,Kolhapur,71.4,3.7,Secondary,93.9,90.7,90.9,79.4,100,454.9,90.98,Pass
+STU0656,Eesha Nayar,Male,17,Aurangabad,63.8,3,Primary,76.6,65.3,64.4,81.8,73.7,361.8,72.36,Pass
+STU0657,Wyatt Sarin,Female,16,Nashik,94.7,6.2,Postgraduate,98.7,100,91.2,91.6,100,481.5,96.3,Pass
+STU0658,Chatura Date,Male,16,Aurangabad,73.5,7.4,Postgraduate,91.2,100,75.4,88.9,89.4,444.9,88.98,Pass
+STU0659,Patrick Saha,Male,16,Mumbai,77.3,5.8,Secondary,98.8,87.8,96.5,99,93.4,475.5,95.1,Pass
+STU0660,Gabriel Natarajan,Female,17,Pune,81.3,7.9,Higher Secondary,100,100,100,100,100,500,100,Pass
+STU0661,Sanya Mitter,Male,19,Solapur,88.9,7.1,Secondary,89.7,86.3,100,96.2,88.8,461,92.2,Pass
+STU0662,Champak Cherian,Male,17,Solapur,57.6,3.7,Higher Secondary,78.3,85.5,82,83.2,85.6,414.6,82.92,Pass
+STU0663,Indrajit Mohanty,Female,17,Kolhapur,75.2,6,Graduate,77.2,69.9,76.6,61.2,74.8,359.7,71.94,Pass
+STU0664,Banjeet Kashyap,Female,17,Kolhapur,56.5,3.8,Postgraduate,46.7,64.3,37.1,43.4,55.5,247,49.4,Pass
+STU0665,Eta Agate,Male,18,Nagpur,83.5,5.4,Postgraduate,94.7,86.3,95.5,100,100,476.5,95.3,Pass
+STU0666,Aarna Doctor,Male,18,Nashik,82.9,7.1,Primary,99.1,80.1,90.5,100,100,469.7,93.94,Pass
+STU0667,Lipika Chaudry,Female,16,Nashik,89.8,1.6,Primary,73.7,78.1,70.8,76.6,73.8,373,74.6,Pass
+STU0668,Krish Raju,Male,16,Nagpur,65.7,5.5,No Formal,68.2,71.2,71.6,68.5,73.5,353,70.6,Pass
+STU0669,Gauri Sen,Female,15,Aurangabad,60.7,2.7,Secondary,72.2,78.2,61.9,65.6,73.6,351.5,70.3,Pass
+STU0670,Anirudh Pandit,Male,17,Satara,97.6,2.1,Secondary,65.7,32.3,54.5,54.9,71.8,279.2,55.84,Pass
+STU0671,Zinal Srivastava,Male,16,Kolhapur,71.5,6.8,Graduate,94.1,94.9,100,97.1,100,486.1,97.22,Pass
+STU0672,Tanveer Sathe,Female,17,Mumbai,90.9,7.2,No Formal,99.5,100,100,100,100,499.5,99.9,Pass
+STU0673,Zayan Khare,Male,17,Satara,93,6.2,Higher Secondary,84.7,72.6,84.2,84.5,94.5,420.5,84.1,Pass
+STU0674,Aarush Lanka,Female,16,Kolhapur,97.6,6.5,Higher Secondary,77.5,80.2,81.2,80.8,87.5,407.2,81.44,Pass
+STU0675,Atharv Mammen,Male,19,Nashik,88.4,5.3,Graduate,79.2,90,87,82.3,78.9,417.4,83.48,Pass
+STU0676,Sathvik Saha,Male,18,Aurangabad,93.6,6.2,No Formal,96.1,84.6,100,100,100,480.7,96.14,Pass
+STU0677,Hardik Bali,Male,16,Solapur,79.3,2.6,Postgraduate,80.7,59.6,72.9,68.5,75.1,356.8,71.36,Pass
+STU0678,Prisha Oommen,Male,16,Kolhapur,97.5,3,Primary,74.2,80.2,74.9,70.3,75.1,374.7,74.94,Pass
+STU0679,Orinder Manne,Male,16,Solapur,75.9,6.6,Primary,89,66.4,93.7,75.8,82.8,407.7,81.54,Pass
+STU0680,Baghyawati Dass,Male,18,Solapur,70.3,4.6,No Formal,67.4,68.7,72.4,79.4,83.1,371,74.2,Pass
+STU0681,Champak Luthra,Male,16,Pune,91.1,7.9,No Formal,99.3,91.3,100,94.6,100,485.2,97.04,Pass
+STU0682,Utkarsh Sami,Female,15,Mumbai,81.6,6.7,Higher Secondary,88.7,100,100,98.5,100,487.2,97.44,Pass
+STU0683,Zayan Prabhu,Male,15,Pune,58.6,3.9,Graduate,64.5,55.8,58.5,63.7,57.2,299.7,59.94,Pass
+STU0684,Hemal Sachdev,Female,18,Aurangabad,78.2,3.4,Primary,100,100,96.8,82.2,92.5,471.5,94.3,Pass
+STU0685,Aarush Karan,Female,19,Kolhapur,95.6,3,Postgraduate,67.5,74.3,81.6,82.7,78,384.1,76.82,Pass
+STU0686,Anusha Chandran,Male,17,Solapur,90.7,5.1,Primary,94.9,100,100,100,100,494.9,98.98,Pass
+STU0687,Urvashi Grewal,Male,17,Solapur,79.6,4.4,Primary,75.3,56.3,72.6,78.6,83.5,366.3,73.26,Pass
+STU0688,Gopal Pradhan,Female,16,Satara,67.7,6.8,Postgraduate,93,97.7,96.9,99.7,98.2,485.5,97.1,Pass
+STU0689,Benjamin Chowdhury,Female,18,Mumbai,85.8,7.5,Graduate,100,100,94.2,100,100,494.2,98.84,Pass
+STU0690,Bina Luthra,Female,19,Aurangabad,82.3,7.6,Primary,92.7,87.8,92.6,91.1,100,464.2,92.84,Pass
+STU0691,Baghyawati Wadhwa,Male,16,Nagpur,95.8,7.9,No Formal,100,89.5,93.6,100,96.6,479.7,95.94,Pass
+STU0692,Manan Chadha,Male,19,Pune,89.2,7.9,Higher Secondary,100,100,96.6,100,100,496.6,99.32,Pass
+STU0693,Ronith Narula,Male,18,Satara,79.7,6.9,Postgraduate,94,100,100,100,94.7,488.7,97.74,Pass
+STU0694,Christopher Gokhale,Female,19,Kolhapur,69.7,7.6,Primary,82.7,92.2,86.3,89.5,89.8,440.5,88.1,Pass
+STU0695,Aayush Pillai,Male,17,Satara,66.1,7.3,Secondary,90,98.2,99.6,100,92.1,479.9,95.98,Pass
+STU0696,Adya Deol,Male,18,Mumbai,75.3,6.4,Postgraduate,100,97.4,100,93.7,100,491.1,98.22,Pass
+STU0697,Jason Seshadri,Male,19,Mumbai,84.3,5.8,Secondary,100,100,100,99.8,100,499.8,99.96,Pass
+STU0698,Quincy Mangal,Female,18,Mumbai,67.9,6.4,Postgraduate,82.3,68.3,74.7,73,68.5,366.8,73.36,Pass
+STU0699,Waida Sarraf,Male,17,Nagpur,96.9,7,Higher Secondary,99.5,100,93.4,96.7,98,487.6,97.52,Pass
+STU0700,Ayush Keer,Male,18,Nashik,59,2.3,Higher Secondary,71.3,89.7,76.6,75,72.4,385,77,Pass
+STU0701,Garima Kala,Male,16,Pune,82.8,4.2,Secondary,49.9,48.6,53.7,67.6,61.8,281.6,56.32,Pass
+STU0702,Lavanya Venkataraman,Male,15,Satara,86.2,6.1,Primary,99,100,100,100,100,499,99.8,Pass
+STU0703,Tanvi Wable,Female,17,Satara,90.1,7.3,Secondary,100,96.8,100,98,94.7,489.5,97.9,Pass
+STU0704,Zarna Menon,Female,16,Solapur,83.7,5.6,No Formal,83,87.4,72.6,84.7,87.9,415.6,83.12,Pass
+STU0705,Charan Thakur,Female,18,Kolhapur,65.3,5.4,Graduate,83.4,75.1,76.4,80.9,95.2,411,82.2,Pass
+STU0706,Abhiram Kunda,Male,18,Pune,91,6.2,Secondary,95.4,68.4,97,88.5,96,445.3,89.06,Pass
+STU0707,Anvi Chadha,Male,15,Aurangabad,70.4,1.5,Postgraduate,55,80.4,57.1,48.7,73.7,314.9,62.98,Pass
+STU0708,Neelima Shan,Male,15,Nagpur,59.6,4.9,Primary,75.3,64.8,76.4,67.9,86.3,370.7,74.14,Pass
+STU0709,Ayush Mohanty,Female,15,Kolhapur,88.6,1.3,Primary,62.8,50.5,71.7,64.6,67.5,317.1,63.42,Pass
+STU0710,Udarsh Sur,Female,17,Solapur,64.5,5.8,Primary,91.5,87.6,87.6,91.4,87.6,445.7,89.14,Pass
+STU0711,David Raghavan,Male,19,Nashik,71.8,1.2,Higher Secondary,66.9,60,71.9,62.2,67.6,328.6,65.72,Pass
+STU0712,Ridhi Agate,Female,15,Kolhapur,70.9,2.5,Secondary,65.8,60.8,75.9,68.2,64.3,335,67,Pass
+STU0713,Janaki Kurian,Female,17,Mumbai,61.4,5.2,Graduate,80,75.3,95.1,89.4,87.6,427.4,85.48,Pass
+STU0714,Jonathan Kota,Female,16,Solapur,69.3,5.1,Postgraduate,81.3,84.5,72,95.6,88,421.4,84.28,Pass
+STU0715,Fitan Nazareth,Male,19,Solapur,81.2,3.8,Secondary,71.7,74.2,68.6,76.1,79,369.6,73.92,Pass
+STU0716,Kavya Chakraborty,Male,19,Kolhapur,76.6,4.6,Secondary,74,81,75.6,76.1,85.8,392.5,78.5,Pass
+STU0717,Banjeet Hayer,Female,19,Solapur,76.6,1.9,Postgraduate,54.9,61.6,45.1,56.2,49.7,267.5,53.5,Pass
+STU0718,Bhavini Khanna,Female,16,Solapur,70.1,3.1,Secondary,76.5,74.4,93.9,73.6,87.9,406.3,81.26,Pass
+STU0719,Ati Srinivas,Female,19,Nagpur,90,3.7,Secondary,84.9,100,85.2,89.7,78.1,437.9,87.58,Pass
+STU0720,Waida Sarkar,Female,15,Pune,94.8,6.5,Secondary,78.4,98.9,78.1,99.4,85.8,440.6,88.12,Pass
+STU0721,Yasti Patel,Male,19,Nashik,71.3,4.8,Secondary,63.5,84.7,73,82.5,84.1,387.8,77.56,Pass
+STU0722,Wyatt Munshi,Male,19,Satara,90.8,6.4,No Formal,94.8,100,100,99.7,100,494.5,98.9,Pass
+STU0723,Ishanvi Golla,Male,19,Satara,87.7,5.9,Higher Secondary,83.9,100,94.5,89.1,100,467.5,93.5,Pass
+STU0724,Alexander Swamy,Female,17,Kolhapur,96.2,3.5,No Formal,95.3,84.8,100,92.3,78.7,451.1,90.22,Pass
+STU0725,Ekiya Luthra,Male,15,Nashik,60.8,3.3,Graduate,53.7,82.6,57.8,71.9,63.8,329.8,65.96,Pass
+STU0726,Liam Baria,Male,19,Nagpur,60.9,3.9,Secondary,48.8,39.1,51.2,44.1,46.5,229.7,45.94,Pass
+STU0727,Chanchal Deo,Male,16,Satara,66,5.7,Secondary,87.3,73.5,77.9,72.1,78.1,388.9,77.78,Pass
+STU0728,Chakrika Merchant,Male,18,Aurangabad,60.4,7.2,Graduate,96.1,99.8,96.7,100,82.6,475.2,95.04,Pass
+STU0729,Aarna Dara,Female,17,Solapur,56.2,2.6,Primary,49.9,56.4,49.2,50.3,42.1,247.9,49.58,Pass
+STU0730,Shaurya Mistry,Male,18,Solapur,83,7,Higher Secondary,90.6,100,98.8,100,100,489.4,97.88,Pass
+STU0731,Neelima Sengupta,Female,19,Satara,90.6,1.6,Higher Secondary,55.2,43,57.6,50.6,65.5,271.9,54.38,Pass
+STU0732,Matthew Ranganathan,Female,15,Solapur,70.2,1.3,Primary,52.3,60,38.5,44.6,54.5,249.9,49.98,Pass
+STU0733,Ishaan Wason,Male,16,Satara,74.2,6.7,Primary,100,86.4,98.6,86,99.1,470.1,94.02,Pass
+STU0734,Wyatt Magar,Male,18,Satara,70.1,4.5,Higher Secondary,83.3,50.7,70,62.8,82.6,349.4,69.88,Pass
+STU0735,Wakeeta Kakar,Female,17,Nashik,98.8,2.4,Graduate,81.2,90.7,100,97.3,83,452.2,90.44,Pass
+STU0736,Harinakshi Thaman,Male,19,Nashik,72.6,6.1,Graduate,71.2,61.3,85.7,96.4,80.3,394.9,78.98,Pass
+STU0737,Garima Lal,Female,17,Mumbai,70.6,4.7,Primary,74.3,62.4,70.7,70.6,77.8,355.8,71.16,Pass
+STU0738,Frado D’Alia,Male,15,Pune,69.7,5.3,Secondary,95.2,87.6,89.5,94,88.3,454.6,90.92,Pass
+STU0739,Dalaja Nath,Male,15,Solapur,59.7,5,Primary,79.1,71.9,75.1,69.5,80,375.6,75.12,Pass
+STU0740,Oviya Gara,Female,18,Satara,78.1,3.9,No Formal,76,96.9,89.9,79.2,86.8,428.8,85.76,Pass
+STU0741,Aadi Munshi,Female,19,Nagpur,72.9,6.8,Primary,90.4,100,92.7,100,95.2,478.3,95.66,Pass
+STU0742,Yamini Swaminathan,Male,18,Aurangabad,71.8,1.9,Postgraduate,58.8,58.7,59.5,56.8,68.8,302.6,60.52,Pass
+STU0743,Peter Bera,Male,16,Aurangabad,72.5,1.2,Higher Secondary,46.6,80.3,55,66.2,79.8,327.9,65.58,Pass
+STU0744,Damini Sethi,Female,18,Mumbai,87.3,6.2,Secondary,75.4,82.1,88,93.3,87.5,426.3,85.26,Pass
+STU0745,Nidra Pal,Female,18,Mumbai,77.4,2.8,Primary,64.1,78.5,72.6,65.3,76.7,357.2,71.44,Pass
+STU0746,Waida Sur,Female,17,Kolhapur,91.2,3.1,Postgraduate,82.9,78.2,73,85.1,87.1,406.3,81.26,Pass
+STU0747,Rishi Kumer,Female,19,Aurangabad,84.2,2,Postgraduate,69.9,72.8,78.1,76.7,80.2,377.7,75.54,Pass
+STU0748,Neel Dave,Female,18,Satara,95.8,1.1,Higher Secondary,68.9,65.5,62.5,57.3,66.8,321,64.2,Pass
+STU0749,Manthan Keer,Male,19,Aurangabad,97.7,1.5,Graduate,78.2,87.9,73.6,77.5,94.3,411.5,82.3,Pass
+STU0750,Dhriti De,Male,19,Satara,81,7.1,Higher Secondary,100,93.6,97.7,85.5,94.4,471.2,94.24,Pass
+STU0751,Harita Banerjee,Female,16,Nagpur,58.5,7,Graduate,75.2,69.8,63.6,80.6,72.7,361.9,72.38,Pass
+STU0752,Lakshit Dhillon,Male,18,Mumbai,79.4,6.8,Postgraduate,91.7,73.7,100,91.9,89.3,446.6,89.32,Pass
+STU0753,Saumya Khatri,Female,15,Satara,96.4,3.5,Higher Secondary,97.9,100,88,89.2,90.2,465.3,93.06,Pass
+STU0754,Hemang Dugal,Female,17,Mumbai,75.7,7.2,Postgraduate,100,100,100,100,100,500,100,Pass
+STU0755,Sai Chaudhari,Male,18,Kolhapur,81.4,5.6,Primary,78.8,85.8,86.4,84.6,89.1,424.7,84.94,Pass
+STU0756,Imaran Magar,Female,17,Nagpur,82.9,3.7,Primary,76,84.8,71.3,68.9,78.2,379.2,75.84,Pass
+STU0757,Urvi Solanki,Female,19,Kolhapur,98.9,1.3,Postgraduate,62.5,71.3,52.1,82.5,71.2,339.6,67.92,Pass
+STU0758,Yashasvi Shukla,Male,16,Aurangabad,82.2,6,Primary,60.1,78.4,79.4,73.4,71.8,363.1,72.62,Pass
+STU0759,Forum Grewal,Female,17,Aurangabad,64.7,7.3,Secondary,66.9,57.2,62.3,84.3,69.7,340.4,68.08,Pass
+STU0760,Damyanti Rajan,Male,16,Pune,98.2,4.6,Secondary,77.8,92.7,89.2,86.4,93.2,439.3,87.86,Pass
+STU0761,Wahab Tata,Male,19,Mumbai,60.5,2.9,Secondary,67.5,59.9,66.4,57.8,67.6,319.2,63.84,Pass
+STU0762,Omaja Hora,Female,18,Kolhapur,57.6,3.7,Primary,73,72.7,69.8,68.9,66.1,350.5,70.1,Pass
+STU0763,Ekani Dara,Female,17,Solapur,58.5,2.3,Primary,62.5,72.9,59.7,67.4,76.2,338.7,67.74,Pass
+STU0764,Krishna Zachariah,Male,16,Satara,84.8,3,Higher Secondary,77.5,82.7,81.2,84,71.6,397,79.4,Pass
+STU0765,Nachiket Ramanathan,Male,16,Aurangabad,69.1,6.6,No Formal,91.4,91.2,87.6,98,98.2,466.4,93.28,Pass
+STU0766,Bhavya Divan,Female,15,Nashik,77,1.9,No Formal,71.2,55.3,79.8,51.4,74.9,332.6,66.52,Pass
+STU0767,Isha Date,Female,17,Kolhapur,77.1,1.4,Primary,55.3,39.6,54.9,50.2,49.8,249.8,49.96,Pass
+STU0768,Deepa Kannan,Male,15,Pune,75.8,3.4,Higher Secondary,89.8,81.4,73.2,77,77.6,399,79.8,Pass
+STU0769,Darsh Desai,Female,19,Solapur,81.3,2,Higher Secondary,61.7,72.7,56.5,66.3,78.6,335.8,67.16,Pass
+STU0770,Reva Bora,Female,19,Nagpur,85.8,1.8,Graduate,49.7,56.4,65.6,69,61.7,302.4,60.48,Pass
+STU0771,Libni Thaker,Male,16,Mumbai,66.4,1.6,Secondary,62.7,73.2,67.9,61.7,63.3,328.8,65.76,Pass
+STU0772,Meghana Lanka,Female,15,Aurangabad,80.9,7.7,Primary,89.2,81.3,79.8,82.5,98.8,431.6,86.32,Pass
+STU0773,Chaitanya Sundaram,Male,19,Solapur,96.4,4.2,Primary,83.5,65.3,79.4,74.6,76.2,379,75.8,Pass
+STU0774,Saanvi Bail,Male,16,Pune,56.9,7.9,Postgraduate,98.8,90,96.5,97.3,95.9,478.5,95.7,Pass
+STU0775,Warhi Magar,Male,17,Kolhapur,85.2,4.2,Postgraduate,85.7,74.5,94.2,84,87.4,425.8,85.16,Pass
+STU0776,Theodore Mannan,Male,16,Aurangabad,67.9,2.2,Secondary,46.8,59.7,65.1,77.1,70.2,318.9,63.78,Pass
+STU0777,Fariq Nagi,Female,18,Kolhapur,93.8,2.3,Postgraduate,67.8,79.5,92.9,84.4,90.6,415.2,83.04,Pass
+STU0778,Forum Sinha,Male,17,Mumbai,83.6,7.1,Postgraduate,100,100,95.1,100,100,495.1,99.02,Pass
+STU0779,Logan Joshi,Female,17,Pune,81.7,2,Secondary,70.2,66.1,67.8,66,82.9,353,70.6,Pass
+STU0780,Anirudh Wadhwa,Male,16,Nagpur,93.4,7.5,Higher Secondary,99.4,99.3,98.5,100,92.4,489.6,97.92,Pass
+STU0781,Nirja Sekhon,Male,16,Solapur,76,3.7,Secondary,75.8,83.7,61.7,72.2,72.9,366.3,73.26,Pass
+STU0782,Ikbal Sharma,Male,17,Satara,91.9,1.1,Secondary,87.3,84,80.4,75.9,87.4,415,83,Pass
+STU0783,Naksh Rege,Female,18,Nagpur,86.9,5.3,Graduate,94.9,100,100,96.7,91.1,482.7,96.54,Pass
+STU0784,Nilima Sridhar,Female,17,Solapur,58.3,7.3,Primary,96.8,100,91,100,98.1,485.9,97.18,Pass
+STU0785,Eiravati Sethi,Male,18,Aurangabad,81,2,Secondary,72.4,59.5,80.5,78.9,85.3,376.6,75.32,Pass
+STU0786,Lajita Kothari,Female,19,Kolhapur,94.6,3.9,Graduate,76.9,55.2,77,65,80.9,355,71,Pass
+STU0787,Jalsa Vyas,Female,17,Solapur,84.3,2,Graduate,67.5,79.3,74.5,59.7,69.2,350.2,70.04,Pass
+STU0788,Lakshmi Vohra,Female,15,Satara,63.7,2.4,Primary,50.7,67.9,57.1,57.4,56.4,289.5,57.9,Pass
+STU0789,Champak Shanker,Male,15,Kolhapur,55.2,2.4,Postgraduate,76.3,71.1,69.4,87.7,69.5,374,74.8,Pass
+STU0790,Bishakha Mukherjee,Female,19,Kolhapur,60.2,2.7,Primary,63.2,55.8,51.3,63.6,58,291.9,58.38,Pass
+STU0791,Hardik Manda,Male,15,Nashik,62,3.1,Graduate,62,47.1,71.2,66.1,58,304.4,60.88,Pass
+STU0792,Nakul Peri,Female,15,Mumbai,97.4,6.8,Secondary,98.5,100,97.3,100,100,495.8,99.16,Pass
+STU0793,Ekantika Taneja,Male,17,Aurangabad,97.3,4.5,No Formal,88.7,100,100,100,86.1,474.8,94.96,Pass
+STU0794,Brijesh Dugar,Male,15,Solapur,74.6,4.4,Postgraduate,92.6,100,88.1,98.3,97.9,476.9,95.38,Pass
+STU0795,Kai Chad,Female,15,Satara,90.1,1.1,Primary,52.3,39.6,53.1,50.1,57.3,252.4,50.48,Pass
+STU0796,Zehaan Keer,Female,15,Satara,57.9,2,No Formal,52.7,47.1,37.5,55.4,46.2,238.9,47.78,Pass
+STU0797,Maya Jhaveri,Male,18,Solapur,68.3,6.3,Graduate,81.1,89.4,86.7,80.5,92.4,430.1,86.02,Pass
+STU0798,Isaac Konda,Female,18,Pune,93.5,3.9,Higher Secondary,58.1,46.7,53.1,59.2,64.2,281.3,56.26,Pass
+STU0799,Rajata Iyengar,Female,15,Aurangabad,73.3,,Graduate,93.3,95.3,93.5,80.1,88.8,451,90.2,Pass
+STU0800,Rehaan Tata,Male,15,Satara,78.7,6.6,Primary,95.3,94,95,96.7,100,481,96.2,Pass
+STU0801,Shaurya Oak,Female,19,Nashik,69.4,2.3,Graduate,49.9,58.6,65.6,47.3,68.2,289.6,57.92,Pass
+STU0802,Damini Dixit,Male,16,Aurangabad,66.8,5.1,Postgraduate,87.9,72.6,67.5,66.2,75.1,369.3,73.86,Pass
+STU0803,Kabir Singhal,Female,17,Pune,93.4,7.3,Secondary,88.2,85.3,89.9,87.4,99.6,450.4,90.08,Pass
+STU0804,Ekaraj Wable,Female,18,Satara,89,6,Secondary,100,100,100,95.7,100,495.7,99.14,Pass
+STU0805,Aadi Nagy,Male,15,Pune,73.7,1.9,No Formal,61,71.1,58.1,63.9,78.4,332.5,66.5,Pass
+STU0806,Lakshit Pradhan,Male,16,Nagpur,82.2,1.3,Secondary,79.1,78.2,64.3,70.6,67.4,359.6,71.92,Pass
+STU0807,Nidra Sani,Female,18,Kolhapur,66.7,7.3,No Formal,99.9,82.5,81.1,78.7,95.8,438,87.6,Pass
+STU0808,Charan Khalsa,Female,16,Nashik,89.5,7,Postgraduate,100,98.2,93.5,100,100,491.7,98.34,Pass
+STU0809,Oni Chadha,Female,18,Nashik,89.7,5.2,Higher Secondary,97.6,95,94.5,100,95.2,482.3,96.46,Pass
+STU0810,Jairaj Sanghvi,Female,16,Kolhapur,70.6,2.1,Postgraduate,61.2,76.7,62.5,77.7,81.6,359.7,71.94,Pass
+STU0811,Robert Bhatti,Male,19,Pune,55.5,3.8,Postgraduate,66.2,85.3,77.7,65.8,59,354,70.8,Pass
+STU0812,Lucky Doshi,Male,16,Satara,73.8,7.6,Secondary,100,87.6,100,100,100,487.6,97.52,Pass
+STU0813,Triveni Raghavan,Female,18,Nashik,86.4,4.6,Graduate,97.4,100,100,98.7,100,496.1,99.22,Pass
+STU0814,Raksha Bora,Male,19,Nashik,75.3,3.2,Primary,81.9,82.9,89.4,79.7,90.2,424.1,84.82,Pass
+STU0815,Max Sridhar,Male,19,Nashik,84.9,4.7,No Formal,73.3,67.9,81.3,70.5,76.4,369.4,73.88,Pass
+STU0816,Victor Halder,Female,15,Pune,90.8,7.7,,100,96.9,100,97.8,100,494.7,98.94,Pass
+STU0817,Omisha Bath,Female,19,Pune,89.5,5.4,Postgraduate,92.3,93.7,99.3,94.2,89.5,469,93.8,Pass
+STU0818,Forum Vaidya,Male,17,Mumbai,75.7,1.4,Graduate,58.6,61.9,53.8,55.6,63.2,293.1,58.62,Pass
+STU0819,Nirja Dasgupta,Male,16,Aurangabad,70.8,3,Graduate,73.4,78.6,80.2,72,69.2,373.4,74.68,Pass
+STU0820,Ati Pillai,Female,15,Aurangabad,71.6,7.9,Secondary,87.8,88.2,89.5,96.8,94.7,457,91.4,Pass
+STU0821,Gagan Varkey,Female,19,Aurangabad,66.3,2.7,Higher Secondary,60.8,46.2,65,69.5,67.7,309.2,61.84,Pass
+STU0822,Yashawini Pall,Male,15,Nagpur,71.8,6,Higher Secondary,84.3,91.3,78,81.3,81.9,416.8,83.36,Pass
+STU0823,Ijaya More,Male,19,Satara,99.1,5.8,No Formal,84.8,82.6,82.4,90.9,95.5,436.2,87.24,Pass
+STU0824,Onkar Wadhwa,Female,16,Pune,87,1.9,Higher Secondary,67.4,60.8,58.2,75.8,65.8,328,65.6,Pass
+STU0825,Wridesh Karpe,Female,17,Mumbai,71.8,5.3,Higher Secondary,74.4,67.2,73.7,70.1,72.1,357.5,71.5,Pass
+STU0826,Yashodhara Dara,Female,17,Mumbai,95.7,6.6,Higher Secondary,100,94,100,100,100,494,98.8,Pass
+STU0827,Anusha Rastogi,Male,18,Mumbai,64.3,4.9,Graduate,83.7,99.5,77.4,85.7,94.1,440.4,88.08,Pass
+STU0828,Krishna Samra,Female,16,Kolhapur,66.2,2.2,Primary,88.6,85,78.9,69.7,79.3,401.5,80.3,Pass
+STU0829,Janya Narayanan,Female,15,Nashik,72,6.9,No Formal,87.7,90.5,85.6,93.3,90.4,447.5,89.5,Pass
+STU0830,Rachana Desai,Male,16,Satara,79.7,3.8,Primary,84.6,76.9,72.4,69.9,74.1,377.9,75.58,Pass
+STU0831,Daksha Munshi,Female,18,Kolhapur,83.7,6.4,Graduate,94.3,93.4,96.9,87,95.8,467.4,93.48,Pass
+STU0832,Manya Bakshi,Male,17,Nagpur,67.9,5,Graduate,86.7,63.7,83,68.2,61.5,363.1,72.62,Pass
+STU0833,Zashil Bahri,Female,19,Kolhapur,59.5,5,Graduate,78.2,63.4,78.3,67,73.8,360.7,72.14,Pass
+STU0834,Tripti Mohan,Female,17,Nashik,94.4,2,No Formal,56.2,46.6,80.4,60.8,68.4,312.4,62.48,Pass
+STU0835,Isha Doshi,Female,15,Satara,74.1,1.3,Primary,38.8,35.5,51.5,41.9,46.8,214.5,42.9,Pass
+STU0836,Anay Mittal,Male,16,Solapur,62.6,4.2,Postgraduate,53.9,53.4,59.5,47.2,52.8,266.8,53.36,Pass
+STU0837,Orinder Borra,Female,16,Mumbai,58.8,3.2,Graduate,51.7,69.8,61.7,69.7,70.3,323.2,64.64,Pass
+STU0838,Zarna Barad,Male,15,Pune,94.4,7.3,Secondary,90.4,91.8,100,96.4,100,478.6,95.72,Pass
+STU0839,Eiravati Ratta,Male,19,Mumbai,96.6,2.1,Secondary,82.5,79.6,66,72.1,68.6,368.8,73.76,Pass
+STU0840,Rishi Banerjee,Male,19,Solapur,89,5.2,Graduate,90.8,71.3,87.8,83.3,90.8,424,84.8,Pass
+STU0841,Aarush Gulati,Male,17,Aurangabad,93.1,6.6,Primary,100,79.2,100,100,100,479.2,95.84,Pass
+STU0842,Rajeshri Venkatesh,Male,17,Satara,96.6,2.9,Primary,73.3,88.8,80.6,65.2,76.4,384.3,76.86,Pass
+STU0843,Januja Wable,Female,17,Satara,79.9,4.6,No Formal,74.3,79.4,75.3,84.4,78.8,392.2,78.44,Pass
+STU0844,Yauvani Sathe,Male,17,Pune,86.2,6.2,Higher Secondary,94.1,100,100,100,100,494.1,98.82,Pass
+STU0845,Yochana Dada,Male,17,Aurangabad,62.4,4.7,Secondary,78.6,68.9,76.5,80.3,80.2,384.5,76.9,Pass
+STU0846,Oeshi Devi,Male,15,Aurangabad,68.4,7.8,Primary,94.4,100,100,98.1,99.2,491.7,98.34,Pass
+STU0847,Geetika Balay,Female,17,Nagpur,70.5,4.5,Postgraduate,100,81.6,89.7,99.1,81.6,452,90.4,Pass
+STU0848,Brinda Khare,Female,15,Solapur,69.1,2.6,Graduate,62.9,64.6,60.4,67.6,65.3,320.8,64.16,Pass
+STU0849,Ubika Keer,Male,18,Kolhapur,94.8,5.5,No Formal,87.9,100,97.9,86.2,95.2,467.2,93.44,Pass
+STU0850,Brinda Madan,Female,18,Satara,88.1,5.1,Higher Secondary,85.8,65.2,75.1,66,76.7,368.8,73.76,Pass
+STU0851,Luke Sem,Female,17,Mumbai,90.6,3.1,Postgraduate,78.5,71.4,94,80.6,71,395.5,79.1,Pass
+STU0852,Yutika Lata,Female,18,Pune,99.6,1.5,Graduate,76.1,58.5,71.2,74.9,71.9,352.6,70.52,Pass
+STU0853,Samarth Kakar,Male,19,Nashik,57.2,1.9,Postgraduate,45.2,37.5,40.1,28.7,44.3,195.8,39.16,Fail
+STU0854,Yatan Bhakta,Male,16,Nashik,57.2,3.2,Graduate,71,59.6,64,69.9,78.7,343.2,68.64,Pass
+STU0855,Yamini Garde,Female,15,Nagpur,82.7,5.1,Postgraduate,77.7,88.4,88.9,85.5,81.9,422.4,84.48,Pass
+STU0856,Bishakha Kannan,Male,15,Satara,62.6,1.7,Higher Secondary,59.9,52.3,75.9,72.4,70.6,331.1,66.22,Pass
+STU0857,Nakul Kashyap,Female,19,Kolhapur,79.1,1.5,No Formal,74.4,67.7,71,70.4,77,360.5,72.1,Pass
+STU0858,Vrinda Mannan,Male,15,Pune,93,2.3,Higher Secondary,56.7,65.2,38,63,49.8,272.7,54.54,Pass
+STU0859,Lakshit Patil,Female,17,Satara,58.4,7.2,Graduate,69.1,80.3,70.9,68.4,79.8,368.5,73.7,Pass
+STU0860,Widisha Trivedi,Female,16,Solapur,91,5.7,No Formal,81.3,81.4,89.1,86.9,100,438.7,87.74,Pass
+STU0861,Tejas Bhatia,Female,18,Satara,74.9,4.1,Primary,84.7,88.3,73.3,72.8,71.1,390.2,78.04,Pass
+STU0862,Yachana Rout,Male,17,Aurangabad,79.8,2.4,Higher Secondary,57.2,50.8,55.6,61.7,50.4,275.7,55.14,Pass
+STU0863,Rehaan D’Alia,Male,17,Satara,60.6,2.2,Postgraduate,63.6,60.9,56.9,69.1,60.5,311,62.2,Pass
+STU0864,Gunbir Sule,Male,15,Nagpur,65.7,3.3,Primary,67.2,60.7,63.1,68,71.6,330.6,66.12,Pass
+STU0865,Niharika Acharya,Female,19,Aurangabad,98.8,7.6,Secondary,100,97.1,100,95.3,100,492.4,98.48,Pass
+STU0866,Meera Raman,Female,16,Solapur,90.8,3.9,Graduate,75.1,57.8,62.4,76.9,73.5,345.7,69.14,Pass
+STU0867,Jason Subramaniam,Male,19,Nagpur,87.9,5.9,No Formal,95.7,94.3,97.6,86.7,90.5,464.8,92.96,Pass
+STU0868,Benjamin Rastogi,Female,16,Satara,78.5,1.6,Secondary,65.2,59.9,78.8,52.8,68.3,325,65,Pass
+STU0869,Vihaan Doshi,Male,15,Aurangabad,93.2,2,Primary,77.3,84.1,70.6,74.7,75.2,381.9,76.38,Pass
+STU0870,Charita Sem,Male,15,Kolhapur,89.2,4.9,Primary,82.2,83,82.7,80.9,94.2,423,84.6,Pass
+STU0871,Xavier Sem,Female,18,Nashik,96.2,1.1,Graduate,64.9,61.9,74.7,71,68.6,341.1,68.22,Pass
+STU0872,Ijaya Balan,Male,17,Nashik,56.3,1.6,No Formal,54.3,65.9,42.8,53.1,52.6,268.7,53.74,Pass
+STU0873,Aarush Pall,Male,19,Mumbai,58.4,1.1,Graduate,34.4,44,52.9,47.5,56.4,235.2,47.04,Pass
+STU0874,Januja Arora,Female,17,Pune,84.3,6.6,Primary,94.8,78.5,100,100,92.4,465.7,93.14,Pass
+STU0875,Neelima Chauhan,Female,17,Mumbai,64.9,4.1,No Formal,56.9,52.6,51.4,55.9,48.4,265.2,53.04,Pass
+STU0876,Netra Guha,Male,17,Nashik,79.1,1.6,Postgraduate,84.3,67.7,85.9,72.1,79.9,389.9,77.98,Pass
+STU0877,Ucchal Chokshi,Male,16,Kolhapur,89.1,5.4,Graduate,88.8,84.5,82.1,79.8,87.7,422.9,84.58,Pass
+STU0878,Tristan Banerjee,Female,15,Pune,57.6,7.8,Graduate,95.7,76.9,86.2,93,81.9,433.7,86.74,Pass
+STU0879,Irya Samra,Male,15,Aurangabad,84.6,6.5,Secondary,98,100,100,100,100,498,99.6,Pass
+STU0880,Udant Loke,Male,17,Mumbai,93.2,3.6,No Formal,98.5,100,95.9,99.6,99,493,98.6,Pass
+STU0881,Vedant Gokhale,Female,16,Satara,58.5,4.3,Secondary,60.8,61.7,59.1,65.5,69.3,316.4,63.28,Pass
+STU0882,Mohammed Sodhi,Female,17,Aurangabad,90.1,4.1,Higher Secondary,79.8,99,70.8,90.2,89.4,429.2,85.84,Pass
+STU0883,Veer Chauhan,Female,16,Nagpur,64.3,4.3,Postgraduate,66,33.2,53.4,65.3,65.6,283.5,56.7,Pass
+STU0884,Kavya Dey,Male,19,Kolhapur,92.5,5.5,Postgraduate,67.4,70.8,73.2,74.3,79,364.7,72.94,Pass
+STU0885,Charita Chacko,Male,16,Pune,76.6,2,Primary,54.7,51.8,63,59.1,58.8,287.4,57.48,Pass
+STU0886,Champak Bhavsar,Female,18,Mumbai,96.9,2.9,Primary,67.3,91.6,71.1,71.1,80.9,382,76.4,Pass
+STU0887,Aarnav Mody,Female,18,Satara,95.5,8,Postgraduate,84.6,86.4,100,100,98.6,469.6,93.92,Pass
+STU0888,Ranveer Shukla,Male,19,Aurangabad,62.8,1.2,Primary,45.1,46.4,34.8,54.6,56.8,237.7,47.54,Pass
+STU0889,Nakul Chaudhari,Female,17,Solapur,89,6,Higher Secondary,87.6,76.1,81.7,83.8,94.4,423.6,84.72,Pass
+STU0890,Harshil Hayer,Female,16,Aurangabad,94.4,3.7,Higher Secondary,96.8,92.9,100,96.3,96.9,482.9,96.58,Pass
+STU0891,Raksha Thaman,Male,18,Aurangabad,65.4,,Primary,30.9,31.3,53.2,35.2,46,196.6,39.32,Fail
+STU0892,Jack Nanda,Female,15,Nashik,90.5,6.3,Primary,100,96.4,99,100,100,495.4,99.08,Pass
+STU0893,Lipika Batta,Female,16,Nashik,85.1,4.4,Postgraduate,76.6,63,75.1,77.2,86.8,378.7,75.74,Pass
+STU0894,Avni Salvi,Male,19,Solapur,66.9,1.5,Secondary,70.3,76.3,60.8,63.6,69.5,340.5,68.1,Pass
+STU0895,Karan Shroff,Male,18,Pune,69.7,4.5,Higher Secondary,70.7,78.4,82,79.6,84.5,395.2,79.04,Pass
+STU0896,Shravya Sur,Female,15,Mumbai,77.5,7,Postgraduate,97.8,96.9,94,100,92.3,481,96.2,Pass
+STU0897,Gaurav Chawla,Male,17,Aurangabad,98.7,1.8,Higher Secondary,65.1,40,56.9,53.4,55.6,271,54.2,Pass
+STU0898,Aashi Bhatnagar,Male,15,Solapur,86.3,1.3,Secondary,60.9,72.3,53.7,61.1,76.8,324.8,64.96,Pass
+STU0899,Vasudha Bakshi,Female,15,Solapur,95,4.3,No Formal,82.1,84.4,91.7,67.6,77.7,403.5,80.7,Pass
+STU0900,Ubika Sandhu,Female,18,Pune,83.4,7.2,Postgraduate,100,100,99.9,100,100,499.9,99.98,Pass
+STU0901,Dalbir Krishna,Female,17,Mumbai,98.2,2.8,Graduate,75.1,74.2,66.4,96.5,84.4,396.6,79.32,Pass
+STU0902,Ekansh Varghese,Female,16,Solapur,96.4,5.5,Graduate,100,91.1,97.5,92.6,100,481.2,96.24,Pass
+STU0903,Devansh Sanghvi,Male,17,Nagpur,65.1,1.4,No Formal,63.1,45.5,49.7,51.6,49.5,259.4,51.88,Pass
+STU0904,Jason Upadhyay,Female,19,Solapur,84.1,3.2,No Formal,77.8,87.5,62.9,63.8,84.5,376.5,75.3,Pass
+STU0905,Alexander Mall,Female,16,Pune,70.9,6.2,Graduate,85.3,78.5,81.9,76.6,91,413.3,82.66,Pass
+STU0906,Megha Das,Male,18,Solapur,55.3,4.9,Secondary,70.2,83.1,67.3,70.6,77.6,368.8,73.76,Pass
+STU0907,Saumya Dhar,Male,19,Kolhapur,58.3,4.2,Primary,71.8,55.1,66.9,66.7,66.5,327,65.4,Pass
+STU0908,Rajeshri Contractor,Male,16,Solapur,79.5,6.8,Postgraduate,82.2,76.6,76.2,78.3,92.1,405.4,81.08,Pass
+STU0909,Nidra Butala,Male,17,Mumbai,96,5.3,Graduate,94.3,95.3,99.5,100,98.5,487.6,97.52,Pass
+STU0910,Zayyan Seshadri,Male,18,Kolhapur,85.8,1.5,No Formal,50.7,65.8,43.2,53.2,69.7,282.6,56.52,Pass
+STU0911,Madhavi Merchant,Female,18,Pune,57.4,3.3,Postgraduate,68,75.8,74.3,62.3,71.6,352,70.4,Pass
+STU0912,Inaya Jhaveri,Male,16,Kolhapur,81.2,1.4,Primary,72.9,80.3,69.6,62.9,65.5,351.2,70.24,Pass
+STU0913,Balendra Som,Male,19,Mumbai,86.6,1.4,Higher Secondary,60.1,40.7,69.6,53.7,67.6,291.7,58.34,Pass
+STU0914,Chanchal Dutta,Female,17,Satara,62.7,4.9,Higher Secondary,82.5,78.9,84,90.6,72.6,408.6,81.72,Pass
+STU0915,Vihaan Brar,Female,19,Satara,61.4,7.5,Higher Secondary,100,92.2,100,93.5,92.5,478.2,95.64,Pass
+STU0916,Forum Shanker,Male,17,Mumbai,56.6,4,Primary,67.5,73,72.5,87.8,70.6,371.4,74.28,Pass
+STU0917,Elijah Madan,Male,19,Nagpur,93.4,2.7,Postgraduate,77.3,82.3,76.5,73.1,87.8,397,79.4,Pass
+STU0918,Manan Sachdeva,Female,18,Nagpur,91.4,,Secondary,100,100,100,100,100,500,100,Pass
+STU0919,Hamsini Varma,Female,19,Satara,98.2,1,No Formal,66.1,70.7,60,59.4,57.5,313.7,62.74,Pass
+STU0920,Upkaar Rajagopalan,Female,18,Nagpur,73.4,2.3,Secondary,69.3,68.9,61.4,60.1,68.7,328.4,65.68,Pass
+STU0921,Yasti Mangat,Female,18,Mumbai,79.6,5.2,Higher Secondary,72.4,81.9,90.9,93.8,79.5,418.5,83.7,Pass
+STU0922,Forum Ramachandran,Male,17,Satara,67.5,4.2,Secondary,73.8,62.9,82.4,73.5,77.2,369.8,73.96,Pass
+STU0923,Neel Mukhopadhyay,Male,18,Pune,90.4,2.1,Postgraduate,74.4,63.5,77.1,70.8,68.3,354.1,70.82,Pass
+STU0924,Isha Prabhakar,Female,19,Satara,58.3,2.1,Graduate,74.7,70.4,57.8,70.6,70,343.5,68.7,Pass
+STU0925,Anirudh Amble,Male,15,Mumbai,99.8,4.4,No Formal,89.2,78.4,82.3,89.7,79.9,419.5,83.9,Pass
+STU0926,Aashi Madan,Male,17,Pune,60.7,3.8,Secondary,69.7,63.3,60.5,67.7,73.6,334.8,66.96,Pass
+STU0927,Rushil Varma,Female,19,Solapur,94.9,6.9,Primary,94.8,100,98,100,100,492.8,98.56,Pass
+STU0928,Raksha Chada,Male,16,Satara,89.1,3.6,No Formal,69.2,69.9,56.9,50.7,62.4,309.1,61.82,Pass
+STU0929,Finn Chander,Female,15,Nagpur,79.7,2.2,Secondary,61.1,66.1,71.8,60.3,68,327.3,65.46,Pass
+STU0930,Yashodhara Chada,Female,19,Aurangabad,77.2,4.8,Higher Secondary,75.7,93.6,80,82,74,405.3,81.06,Pass
+STU0931,Harinakshi Devi,Female,15,Mumbai,56.3,1.2,Primary,47.9,51.1,56.6,52,56.6,264.2,52.84,Pass
+STU0932,Anmol Chanda,Female,19,Solapur,93.5,4.7,No Formal,78.7,98.3,80,80.3,83.2,420.5,84.1,Pass
+STU0933,Mugdha Sha,Male,19,Satara,55.8,5,Postgraduate,89.5,54.7,80.7,88.5,73.5,386.9,77.38,Pass
+STU0934,Neha Bajaj,Female,17,Nagpur,98.2,1,Postgraduate,63.5,79.7,59.6,46.4,60.9,310.1,62.02,Pass
+STU0935,Timothy Narang,Male,17,Nashik,76.9,4.7,Secondary,86.5,96.4,98.6,86.7,87.5,455.7,91.14,Pass
+STU0936,Maanav Jain,Female,16,Solapur,64.6,5.6,Postgraduate,79.3,77.3,86.4,82.8,93.8,419.6,83.92,Pass
+STU0937,Pranav Aurora,Male,16,Kolhapur,85.2,2,Graduate,70,71.3,64.1,64.7,69.9,340,68,Pass
+STU0938,Aryan Dara,Male,18,Nagpur,68.1,4,No Formal,72.6,70.9,75.9,80.5,88.1,388,77.6,Pass
+STU0939,Neelima Mann,Male,15,Nagpur,92.9,3.2,Postgraduate,65.5,63.8,72.2,67.2,68.7,337.4,67.48,Pass
+STU0940,Parth Sachdev,Female,19,Mumbai,64.7,6.9,No Formal,100,92.8,100,95.4,100,488.2,97.64,Pass
+STU0941,Yamini Rajan,Male,15,Nashik,59.5,5.8,Secondary,78.3,81.1,82.4,70,78.6,390.4,78.08,Pass
+STU0942,Kamala Prakash,Female,15,Nashik,84.1,6.3,Higher Secondary,95.1,86.3,90,78.9,84.3,434.6,86.92,Pass
+STU0943,Jatin Samra,Male,15,Pune,87.8,1.9,Graduate,80.6,66,80.7,75.2,72.8,375.3,75.06,Pass
+STU0944,Nachiket Dhawan,Male,15,Pune,88.8,7,Secondary,86,83.7,100,94.8,100,464.5,92.9,Pass
+STU0945,Geetika Rastogi,Male,15,Mumbai,72.4,6.3,Higher Secondary,91.5,88,82.7,92.8,90.2,445.2,89.04,Pass
+STU0946,Hredhaan Gola,Female,16,Pune,82.8,1.2,Higher Secondary,62.3,58.5,69.8,66.3,67.4,324.3,64.86,Pass
+STU0947,Geetika Kannan,Female,17,Satara,71.6,2.1,Secondary,55.1,62.9,65,54,51.5,288.5,57.7,Pass
+STU0948,Ijaya Sangha,Female,17,Aurangabad,99.8,3.3,Secondary,100,87,76,91.6,90.9,445.5,89.1,Pass
+STU0949,Ati Suri,Female,16,Nashik,75.8,6.4,Higher Secondary,81.4,85.3,94.6,74.5,90.8,426.6,85.32,Pass
+STU0950,Matthew De,Female,18,Kolhapur,98,4.4,Higher Secondary,88.3,93.4,99,96.6,100,477.3,95.46,Pass
+STU0951,Dalbir Dugar,Female,15,Kolhapur,69.3,6.8,Secondary,82.7,89.5,88,82.2,76.6,419,83.8,Pass
+STU0952,Jai Sodhi,Female,16,Mumbai,66,1.7,Secondary,55,64.3,63.3,73.7,61.4,317.7,63.54,Pass
+STU0953,Anmol Karan,Female,15,Nashik,78.3,4.5,Graduate,88.6,100,96.7,86.2,94.3,465.8,93.16,Pass
+STU0954,Omkaar Sagar,Female,16,Satara,75,2.2,Primary,45.1,51.5,51.5,61.1,68.1,277.3,55.46,Pass
+STU0955,Rachit Walia,Female,19,Nashik,90.8,4.7,Secondary,80.1,78.4,72,66.1,87.5,384.1,76.82,Pass
+STU0956,Jairaj Sethi,Male,17,Mumbai,56.7,7.6,Graduate,87.6,88.4,87.3,96.3,100,459.6,91.92,Pass
+STU0957,Azaan Karpe,Female,15,Pune,73.5,3.5,Graduate,69.5,67.4,67.2,66.9,81.5,352.5,70.5,Pass
+STU0958,Ryan Master,Female,15,Nagpur,60.2,6.4,Graduate,91.7,86.6,96.7,95.6,88.8,459.4,91.88,Pass
+STU0959,Yuvraj Palla,Male,15,Aurangabad,58.6,3.4,Postgraduate,63.3,73.5,66.1,66,72.4,341.3,68.26,Pass
+STU0960,Faris D’Alia,Female,18,Nagpur,81.2,4.8,Secondary,77.7,64,78.6,100,87.1,407.4,81.48,Pass
+STU0961,Quincy Panchal,Female,16,Nagpur,72.4,2.7,Postgraduate,55.1,49.4,68.4,67.8,61.1,301.8,60.36,Pass
+STU0962,Nitesh Bahri,Female,16,Mumbai,75.2,2.8,No Formal,68,66.3,75.3,79,81.3,369.9,73.98,Pass
+STU0963,Mitesh Bassi,Male,15,Kolhapur,64.7,3.2,Secondary,54.2,67.5,56.1,64.9,66.1,308.8,61.76,Pass
+STU0964,Udant Wable,Female,19,Mumbai,88.3,2.6,Secondary,72.1,62.3,85,72.3,71.1,362.8,72.56,Pass
+STU0965,Bishakha Raja,Female,16,Pune,92.8,3,Postgraduate,88.8,89.6,96.8,98,93.6,466.8,93.36,Pass
+STU0966,Ekanta Kashyap,Female,19,Nagpur,73.3,2,Secondary,70.5,71.3,72.9,72.9,75.3,362.9,72.58,Pass
+STU0967,Lipika Agate,Female,18,Pune,73,4.7,Higher Secondary,87.6,100,99,90.2,98.3,475.1,95.02,Pass
+STU0968,Pahal Ramaswamy,Female,17,Nashik,81.4,1.7,Secondary,40.9,39.7,46.4,47.2,55.2,229.4,45.88,Pass
+STU0969,Pranit Pandit,Male,16,Nagpur,,7.4,Higher Secondary,100,89.8,100,100,100,489.8,97.96,Pass
+STU0970,Upadhriti Chadha,Male,15,Satara,87.1,1.3,Secondary,85.5,71.9,85.4,86.1,82.7,411.6,82.32,Pass
+STU0971,Jonathan Nayar,Female,15,Aurangabad,78.9,2.1,Primary,72.6,65.2,67.3,69.5,68.7,343.3,68.66,Pass
+STU0972,Lipika Kata,Female,17,Mumbai,95.1,5.8,Postgraduate,95.4,100,100,100,100,495.4,99.08,Pass
+STU0973,Leela Lala,Male,17,Kolhapur,93.9,1.7,Higher Secondary,67,69.8,83.8,67.2,79.5,367.3,73.46,Pass
+STU0974,Jai Krishnan,Female,17,Aurangabad,85.2,4.1,No Formal,92.4,86.4,91.9,86.8,85.2,442.7,88.54,Pass
+STU0975,Harrison Sarin,Male,17,Pune,63.4,6.7,Primary,88.9,85.1,83.2,90.8,84,432,86.4,Pass
+STU0976,Oviya Setty,Male,16,Pune,86.1,5.6,Postgraduate,74.6,66.9,84.5,84.4,81.8,392.2,78.44,Pass
+STU0977,Ansh Sankar,Female,19,Solapur,59.2,5.1,Secondary,58,70.7,74.7,68.3,62,333.7,66.74,Pass
+STU0978,Damini Guha,Male,18,Kolhapur,80.9,4,Secondary,76.7,67.8,72.8,88.1,72.7,378.1,75.62,Pass
+STU0979,Zashil Gala,Male,17,Solapur,60.8,7,Secondary,100,84.9,99.8,92.9,99.1,476.7,95.34,Pass
+STU0980,Ubika Sarna,Male,18,Aurangabad,75.1,6,Postgraduate,91.6,93,71.9,87.9,83.5,427.9,85.58,Pass
+STU0981,Faqid Chanda,Male,19,Pune,59.1,3.1,Secondary,72,81,78.1,71,91.5,393.6,78.72,Pass
+STU0982,Gauri Swaminathan,Male,16,Pune,66,1.1,Postgraduate,30.4,43.4,64.3,39.8,43.8,221.7,44.34,Pass
+STU0983,Rajata Bhatt,Female,17,Mumbai,76.7,7.7,Higher Secondary,86.6,100,97.2,89.3,100,473.1,94.62,Pass
+STU0984,Yash Warrior,Female,19,Nagpur,64.4,3.7,Postgraduate,71.9,75.8,61.7,75.1,64.4,348.9,69.78,Pass
+STU0985,Ekansh Soni,Female,16,Solapur,74.7,1.3,Secondary,66.4,67.8,61.3,55.1,63.8,314.4,62.88,Pass
+STU0986,Ucchal Nagar,Female,16,Aurangabad,91.2,1.9,Graduate,67.4,57.1,63.6,46,65.9,300,60,Pass
+STU0987,Yamini Goda,Female,18,Nashik,62.6,3.9,Higher Secondary,78.4,84,71.7,75.6,76.5,386.2,77.24,Pass
+STU0988,Shivansh Mani,Female,16,Satara,68.6,7.6,Postgraduate,99.4,90,99.1,97,96.8,482.3,96.46,Pass
+STU0989,Ayaan Sant,Male,18,Aurangabad,66.1,3.7,Graduate,69.1,63.8,65.1,61.7,73.2,332.9,66.58,Pass
+STU0990,Mahika Raja,Female,16,Mumbai,58.9,6.4,Primary,82.9,99.5,74.4,78.9,84.2,419.9,83.98,Pass
+STU0991,Yashvi Oommen,Female,15,Nashik,59.9,1.5,No Formal,53.1,51.7,38.9,50.2,50.4,244.3,48.86,Pass
+STU0992,Eiravati Chand,Female,19,Pune,60.6,7.8,No Formal,100,100,92.3,100,100,492.3,98.46,Pass
+STU0993,Tripti Kara,Male,17,Solapur,65.2,5.2,Postgraduate,68.8,74.1,82.4,78.1,92.6,396,79.2,Pass
+STU0994,Shaurya Rajan,Female,16,Satara,96.9,1.2,Graduate,60.4,75.2,85,61.4,62.3,344.3,68.86,Pass
+STU0995,Shivani Kibe,Male,16,Nagpur,69,1.9,Graduate,58.1,62.7,47.8,59.8,55.8,284.2,56.84,Pass
+STU0996,Nathan Barman,Female,16,Kolhapur,59.3,6.8,Graduate,88.2,77.6,70.8,83.2,93,412.8,82.56,Pass
+STU0997,Tanvi Brar,Male,18,Nagpur,97.4,7,Secondary,99.9,100,100,100,100,499.9,99.98,Pass
+STU0998,Sathvik Sundaram,Female,19,Kolhapur,90.1,2.1,Secondary,61.7,59.5,45.1,63.5,80.2,310,62,Pass
+STU0999,Rushil Misra,Female,19,Mumbai,77.3,1.7,Secondary,53.7,37,53.6,58.5,52.7,255.5,51.1,Pass
+STU1000,Robert Mittal,Female,18,Mumbai,57.6,4.2,Secondary,74.2,59.6,58.5,72.5,58.6,323.4,64.68,Pass
+STU0545,Avi Rana,Female,16,Aurangabad,59.9,2.4,Secondary,68.5,73.3,66.5,68.2,72.6,349.1,69.82,Pass
+STU0516,Geetika Garde,Male,16,Pune,61.3,1.1,No Formal,60.1,45.1,54.6,48.2,50.1,258.1,51.62,Pass
+STU0194,Udarsh Bhalla,Male,19,Kolhapur,75,3,Postgraduate,56.8,54.6,65,55.9,65.2,297.5,59.5,Pass
+STU0012,Megha Raghavan,Female,17,Kolhapur,64.1,7,Postgraduate,70.9,69.8,81.4,84.3,91.8,398.2,79.64,Pass
+STU0280,Jhalak Sehgal,Male,17,Mumbai,89.9,5.6,Primary,100,100,89.4,98.6,100,488,97.6,Pass
+STU0654,Azad Narula,Male,19,Aurangabad,71,1.2,No Formal,70.8,51.3,71.2,72.4,68.1,333.8,66.76,Pass
+STU0644,Andrew Karnik,Female,17,Mumbai,70.9,7.7,Postgraduate,91.2,86.3,90.6,91.4,100,459.5,91.9,Pass
+STU0764,Krishna Zachariah,Male,16,Satara,84.8,3,Higher Secondary,77.5,82.7,81.2,84,71.6,397,79.4,Pass
+STU0199,Sara Chowdhury,Male,18,Aurangabad,72.7,7.2,Primary,98,95,100,100,92,485,97,Pass
+STU0722,Wyatt Munshi,Male,19,Satara,90.8,6.4,No Formal,94.8,100,100,99.7,100,494.5,98.9,Pass

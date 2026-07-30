@@ -39,7 +39,7 @@ def generate_report(df):
     )
     elements.append(
         Paragraph(
-            f"Total Students : {len(df)}",
+            f"Total Students : {df.count()}",
             styles['BodyText']
         )
     )
@@ -181,7 +181,9 @@ def generate_report(df):
 
     for column in summary.columns:
         elements.append(
-            Paragraph(f"<b>{column}</b>", styles["Heading3"])
+            Paragraph(
+                f"<b>{column}</b>",
+                styles["Heading3"])
         )
 
         for stat in summary.index:
@@ -194,7 +196,7 @@ def generate_report(df):
 
         elements.append(Spacer(1, 10))
 
-    elements.append(Spacer(1, 20))
+    elements.append(Spacer(1, 20))  
     
 # Chart inside PDF
 
